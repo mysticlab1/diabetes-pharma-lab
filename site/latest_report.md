@@ -1,6 +1,6 @@
-# 당뇨병 치료제 정보 브리핑 — 2026-11-28 08:09 KST
+# 당뇨병 치료제 정보 브리핑 — 2026-11-29 07:57 KST
 
-최근 90일 이내 자료 220건 / 마지막 수집 2026-11-28T08:09:48+09:00
+최근 90일 이내 자료 221건 / 마지막 수집 2026-11-29T07:57:01+09:00
 
 **주의:** 국내 품목·성분 시범 API는 별도 키 필요. 허가사항·급여기준 변경을 완전히 감시하지 않으며 진료·처방 판단용이 아닙니다.
 
@@ -159,6 +159,12 @@
 
 자료원: PUBMED · 논문 색인
 저널: Critical reviews in food science and nutrition. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-11-24 · GLP-1·GIP
+[Efficacy and safety of incretin-based therapies on depressive symptoms in individuals with or without type 2 diabetes mellitus: A frequentist and Bayesian meta-analysis.](https://pubmed.ncbi.nlm.nih.gov/43103122/)
+
+자료원: PUBMED · 논문 색인
+저널: Psychiatry research. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
 ## 2026-11-23 · insulin icodec
 [A Phase IIIb Clinical Study to Assess the Efficacy and Safety of GZR4 in Subjects With Type 2 Diabetes Mellitus Treated With Basal Insulin](https://clinicaltrials.gov/study/NCT07165223)
@@ -354,12 +360,6 @@
 
 ## 2026-11-16 · dapagliflozin
 [Dapagliflozin](https://api.fda.gov/drug/label.json?search=set_id%3A%22308f6ae6-fab2-4052-bb63-563ac524565b%22&limit=1)
-
-자료원: OPENFDA_LABEL · 미국 라벨 버전
-성분: DAPAGLIFLOZIN. 임상 관련 라벨 항목 식별값: 8ce0901d57917a. 동일 SET ID의 라벨 변경 감지용이며 국내 허가 여부/임상 조치 판단 근거가 아님.
-
-## 2026-11-16 · dapagliflozin
-[Dapagliflozin](https://api.fda.gov/drug/label.json?search=set_id%3A%228019c87e-752c-4b06-8485-e21ed4391231%22&limit=1)
 
 자료원: OPENFDA_LABEL · 미국 라벨 버전
 성분: DAPAGLIFLOZIN. 임상 관련 라벨 항목 식별값: 8ce0901d57917a. 동일 SET ID의 라벨 변경 감지용이며 국내 허가 여부/임상 조치 판단 근거가 아님.
