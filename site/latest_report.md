@@ -1,6 +1,6 @@
-# 당뇨병 치료제 정보 브리핑 — 2026-11-29 07:57 KST
+# 당뇨병 치료제 정보 브리핑 — 2026-11-30 07:59 KST
 
-최근 90일 이내 자료 221건 / 마지막 수집 2026-11-29T07:57:01+09:00
+최근 90일 이내 자료 222건 / 마지막 수집 2026-11-30T07:59:46+09:00
 
 **주의:** 국내 품목·성분 시범 API는 별도 키 필요. 허가사항·급여기준 변경을 완전히 감시하지 않으며 진료·처방 판단용이 아닙니다.
 
@@ -51,6 +51,12 @@
 
 자료원: PUBMED · 논문 색인
 저널: Journal of human nutrition and dietetics : the official journal of the British Dietetic Association. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-11-28 · GLP-1·GIP
+[Atrial Fibrillation in Patients Treated with Tirzepatide: A Systematic Review and Meta-analysis.](https://pubmed.ncbi.nlm.nih.gov/43106401/)
+
+자료원: PUBMED · 논문 색인
+저널: American journal of cardiovascular drugs : drugs, devices, and other interventions. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
 ## 2026-11-27 · dapagliflozin / semaglutide
 [Screening and Intervention for Subclinical Coronary Artery Disease in Patients With Type 2 Diabetes](https://clinicaltrials.gov/study/NCT05700877)
@@ -357,9 +363,3 @@
 
 자료원: CTGOV · 임상시험 등록정보
 연구 등록정보: 단계=['PHASE4'], 모집상태=NOT_YET_RECRUITING, 등록인원=140, 개입=Empagliflozin (oral), Metformin, Sotagliflozin. 임상 효과가 입증됐다는 의미는 아님.
-
-## 2026-11-16 · dapagliflozin
-[Dapagliflozin](https://api.fda.gov/drug/label.json?search=set_id%3A%22308f6ae6-fab2-4052-bb63-563ac524565b%22&limit=1)
-
-자료원: OPENFDA_LABEL · 미국 라벨 버전
-성분: DAPAGLIFLOZIN. 임상 관련 라벨 항목 식별값: 8ce0901d57917a. 동일 SET ID의 라벨 변경 감지용이며 국내 허가 여부/임상 조치 판단 근거가 아님.
