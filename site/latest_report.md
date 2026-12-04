@@ -1,14 +1,26 @@
-# 당뇨병 치료제 정보 브리핑 — 2026-12-04 06:34 KST
+# 당뇨병 치료제 정보 브리핑 — 2026-12-04 20:04 KST
 
-최근 90일 이내 자료 255건 / 마지막 수집 2026-12-04T06:34:27+09:00
+최근 90일 이내 자료 260건 / 마지막 수집 2026-12-04T20:04:18+09:00
 
 **주의:** 국내 품목·성분 시범 API는 별도 키 필요. 허가사항·급여기준 변경을 완전히 감시하지 않으며 진료·처방 판단용이 아닙니다.
+
+## 2027-01-01 · GLP-1·GIP
+[Beyond weight loss: GLP-1-based therapies and the reversal of type 2 diabetes pathophysiology.](https://pubmed.ncbi.nlm.nih.gov/43063617/)
+
+자료원: PUBMED · 논문 색인
+저널: Journal of diabetes and its complications. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
 ## 2026-12-31 · GLP-1·GIP
 [Pharmacy students' knowledge and attitudes regarding GLP-1 receptor agonist adverse effects in obesity management: a cross-sectional study.](https://pubmed.ncbi.nlm.nih.gov/42886550/)
 
 자료원: PUBMED · 논문 색인
 저널: The Libyan journal of medicine. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-04 · SGLT2 / 경구 혈당강하제
+[Efficacy of SGLT-2 inhibitors versus pioglitazone in metabolic dysfunction-associated steatotic liver disease with concurrent diabetes: a systematic review and meta-analysis based on randomized controlled trials.](https://pubmed.ncbi.nlm.nih.gov/43134007/)
+
+자료원: PUBMED · 논문 색인
+저널: Minerva endocrinology. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
 ## 2026-12-03 · tirzepatide
 [A Study of EloraTZP in Adult Participants With Obesity Without Type 2 Diabetes](https://clinicaltrials.gov/study/NCT07881432)
@@ -27,6 +39,24 @@
 
 자료원: PUBMED · 논문 색인
 저널: Diabetes, obesity & metabolism. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-03 · 경구 혈당강하제
+[Network Pharmacology and Molecular Docking Reveal the Multi-Target ​Anti-Diabetic Potential of Jasminum sambac Against Type 2 Diabetes Mellitus.](https://pubmed.ncbi.nlm.nih.gov/43130905/)
+
+자료원: PUBMED · 논문 색인
+저널: Applied biochemistry and biotechnology. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-03 · GLP-1·GIP
+[The Impact of Semaglutide on Mental Health in Adults with Type 2 Diabetes or Obesity: A Systematic Review and Meta-Analysis.](https://pubmed.ncbi.nlm.nih.gov/43132340/)
+
+자료원: PUBMED · 논문 색인
+저널: Endocrine practice : official journal of the American College of Endocrinology and the American Association of Clinical Endocrinologists. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-03 · GLP-1·GIP
+[Glucagon-like peptide-1 receptor agonists for Alzheimer's disease: translational challenges and future therapeutic strategies.](https://pubmed.ncbi.nlm.nih.gov/43133565/)
+
+자료원: PUBMED · 논문 색인
+저널: Translational neurodegeneration. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
 ## 2026-12-02 · semaglutide
 [A Research Study to Look Into How Semaglutide, Together With a Lower Dose of Insulin Glargine, Compares to a Higher Dose of Insulin Glargine Alone in People With Type 2 Diabetes (SUSTAIN OPTIMIZE)](https://clinicaltrials.gov/study/NCT05514535)
@@ -333,33 +363,3 @@
 
 자료원: OPENFDA_LABEL · 미국 라벨 버전
 성분: EMPAGLIFLOZIN. 임상 관련 라벨 항목 식별값: 10498873d75225. 동일 SET ID의 라벨 변경 감지용이며 국내 허가 여부/임상 조치 판단 근거가 아님.
-
-## 2026-11-24 · 경구 혈당강하제
-[\[Association between sodium-glucose co-transporter 2 inhibitors and mortality in cancer patients with coronary artery disease and type 2 diabetes\].](https://pubmed.ncbi.nlm.nih.gov/43068823/)
-
-자료원: PUBMED · 논문 색인
-저널: Zhonghua xin xue guan bing za zhi. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-11-24 · GLP-1·GIP
-[GLP-1 receptor agonists for alcohol use disorder: mechanisms, clinical evidence and testable predictions.](https://pubmed.ncbi.nlm.nih.gov/43076912/)
-
-자료원: PUBMED · 논문 색인
-저널: Psychopharmacology. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-11-24 · GLP-1·GIP
-[Mechanisms of kidney protection by semaglutide in type 2 diabetes and CKD.](https://pubmed.ncbi.nlm.nih.gov/43078995/)
-
-자료원: PUBMED · 논문 색인
-저널: Nature reviews. Nephrology. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-11-24 · 경구 혈당강하제
-[Dairy-derived bioactive peptides in the regulation of obesity and type 2 diabetes: engineered production strategies, mechanisms and translational challenges.](https://pubmed.ncbi.nlm.nih.gov/43080069/)
-
-자료원: PUBMED · 논문 색인
-저널: Critical reviews in food science and nutrition. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-11-24 · GLP-1·GIP
-[Efficacy and safety of incretin-based therapies on depressive symptoms in individuals with or without type 2 diabetes mellitus: A frequentist and Bayesian meta-analysis.](https://pubmed.ncbi.nlm.nih.gov/43103122/)
-
-자료원: PUBMED · 논문 색인
-저널: Psychiatry research. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
