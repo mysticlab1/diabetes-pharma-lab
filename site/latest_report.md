@@ -1,6 +1,6 @@
-# 당뇨병 치료제 정보 브리핑 — 2026-12-05 12:39 KST
+# 당뇨병 치료제 정보 브리핑 — 2026-12-06 12:15 KST
 
-최근 90일 이내 자료 265건 / 마지막 수집 2026-12-05T12:39:35+09:00
+최근 90일 이내 자료 266건 / 마지막 수집 2026-12-06T12:15:50+09:00
 
 **주의:** 국내 품목·성분 시범 API는 별도 키 필요. 허가사항·급여기준 변경을 완전히 감시하지 않으며 진료·처방 판단용이 아닙니다.
 
@@ -57,6 +57,12 @@
 
 자료원: PUBMED · 논문 색인
 저널: PloS one. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-04 · GLP-1·GIP / SGLT2 / 경구 혈당강하제
+[The Impact of Funding Restrictions on the Prescribing of Sodium-Glucose Cotransporter 2 Inhibitors in Adult Heart Failure Management.](https://pubmed.ncbi.nlm.nih.gov/43139733/)
+
+자료원: PUBMED · 논문 색인
+저널: Heart, lung & circulation. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
 ## 2026-12-03 · tirzepatide
 [A Study of EloraTZP in Adult Participants With Obesity Without Type 2 Diabetes](https://clinicaltrials.gov/study/NCT07881432)
@@ -357,9 +363,3 @@
 
 자료원: PUBMED · 논문 색인
 저널: Endocrine. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-11-26 · GLP-1·GIP / 경구 혈당강하제
-[Comparative effects of metformin, semaglutide and tirzepatide on oxidative stress, thiol-disulfide homeostasis and oxidative DNA damage in type 2 diabetes.](https://pubmed.ncbi.nlm.nih.gov/43100035/)
-
-자료원: PUBMED · 논문 색인
-저널: British journal of pharmacology. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
