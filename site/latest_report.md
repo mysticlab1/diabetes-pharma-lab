@@ -1,6 +1,6 @@
-# 당뇨병 치료제 정보 브리핑 — 2026-12-06 12:15 KST
+# 당뇨병 치료제 정보 브리핑 — 2026-12-07 12:32 KST
 
-최근 90일 이내 자료 266건 / 마지막 수집 2026-12-06T12:15:50+09:00
+최근 90일 이내 자료 273건 / 마지막 수집 2026-12-07T12:32:06+09:00
 
 **주의:** 국내 품목·성분 시범 API는 별도 키 필요. 허가사항·급여기준 변경을 완전히 감시하지 않으며 진료·처방 판단용이 아닙니다.
 
@@ -15,6 +15,42 @@
 
 자료원: PUBMED · 논문 색인
 저널: The Libyan journal of medicine. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-05 · GLP-1·GIP
+[Too much of a good thing? The influence of pre-injury BMI reduction, treatment duration, and GLP-1 potency on outcomes following hip fracture surgery.](https://pubmed.ncbi.nlm.nih.gov/43142389/)
+
+자료원: PUBMED · 논문 색인
+저널: European journal of orthopaedic surgery & traumatology : orthopedie traumatologie. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-05 · GLP-1·GIP
+[Comparative review of the pharmacokinetics and pharmacodynamics of GLP-1 receptor agonists.](https://pubmed.ncbi.nlm.nih.gov/43142442/)
+
+자료원: PUBMED · 논문 색인
+저널: European journal of clinical pharmacology. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-05 · GLP-1·GIP
+[Differential risk of nephrolithiasis among individual GLP-1 receptor agonists in type 2 diabetes mellitus: A cohort study.](https://pubmed.ncbi.nlm.nih.gov/43142447/)
+
+자료원: PUBMED · 논문 색인
+저널: European journal of clinical pharmacology. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-05 · SGLT2
+[XLRATE: eXtensive Literature Review of Asian Therapeutic Evidence for Empagliflozin in Cardio-Renal-Metabolic Care.](https://pubmed.ncbi.nlm.nih.gov/43142512/)
+
+자료원: PUBMED · 논문 색인
+저널: Diabetes therapy : research, treatment and education of diabetes and related disorders. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-05 · 경구 혈당강하제
+[Research into the efficacy mechanism and bioactive components of Erjing Prescription ameliorates type 2 diabetes via targeting IRS1/PI3K/AKT signaling pathway.](https://pubmed.ncbi.nlm.nih.gov/43143132/)
+
+자료원: PUBMED · 논문 색인
+저널: Archives of biochemistry and biophysics. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-05 · 경구 혈당강하제
+[Outcome-dependent treatment ascertainment in a study of glucose-lowering therapy and recurrent rheumatoid arthritis readmission.](https://pubmed.ncbi.nlm.nih.gov/43143215/)
+
+자료원: PUBMED · 논문 색인
+저널: Pharmacological research. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
 ## 2026-12-04 · semaglutide
 [Does GLP-1RA Prevent Deterioration of Metabolic State in Prediabetic and Diabetic Patients Treated With Antipsychotic Medication?](https://clinicaltrials.gov/study/NCT04892199)
@@ -327,39 +363,3 @@
 
 자료원: PUBMED · 논문 색인
 저널: American journal of cardiovascular drugs : drugs, devices, and other interventions. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-11-27 · dapagliflozin
-[Screening and Intervention for Subclinical Coronary Artery Disease in Patients With Type 2 Diabetes](https://clinicaltrials.gov/study/NCT05700877)
-
-자료원: CTGOV · 임상시험 등록정보
-연구 등록정보: 단계=['PHASE4'], 모집상태=ACTIVE_NOT_RECRUITING, 등록인원=7300, 개입=CAC-based treatment strategy, Standard treatment. 임상 효과가 입증됐다는 의미는 아님.
-
-## 2026-11-27 · tirzepatide
-[A First-In-Human Study of ARO-ALK7 in Adults With Obesity With and Without Type 2 Diabetes Mellitus](https://clinicaltrials.gov/study/NCT06937203)
-
-자료원: CTGOV · 임상시험 등록정보
-연구 등록정보: 단계=['PHASE1', 'PHASE2'], 모집상태=ACTIVE_NOT_RECRUITING, 등록인원=141, 개입=ARO-ALK7, Placebo. 임상 효과가 입증됐다는 의미는 아님.
-
-## 2026-11-27 · empagliflozin
-[EASi-PROTKT™ - A Study to Test Vicadrostat (BI 690517) Taken Together With Empagliflozin in People With Type 2 Diabetes, High Blood Pressure, and Cardiovascular Disease](https://clinicaltrials.gov/study/NCT07064473)
-
-자료원: CTGOV · 임상시험 등록정보
-연구 등록정보: 단계=['PHASE3'], 모집상태=RECRUITING, 등록인원=11800, 개입=Empagliflozin, Placebo matching Vicadrostat, Vicadrostat. 임상 효과가 입증됐다는 의미는 아님.
-
-## 2026-11-26 · 경구 혈당강하제
-[Dose optimization study of hydroxychloroquine as add-on therapy in patients with uncontrolled type 2 diabetes mellitus.](https://pubmed.ncbi.nlm.nih.gov/43095768/)
-
-자료원: PUBMED · 논문 색인
-저널: Current medical research and opinion. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-11-26 · GLP-1·GIP
-[From GLP-1 Receptor Agonism to Multi-Receptor Targeting in Kidney Disease.](https://pubmed.ncbi.nlm.nih.gov/43096694/)
-
-자료원: PUBMED · 논문 색인
-저널: Nephrology, dialysis, transplantation : official publication of the European Dialysis and Transplant Association - European Renal Association. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-11-26 · 경구 혈당강하제
-[Adjunctive ursodeoxycholic acid in type 2 diabetes: a randomized controlled open-label pilot study.](https://pubmed.ncbi.nlm.nih.gov/43097300/)
-
-자료원: PUBMED · 논문 색인
-저널: Endocrine. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
