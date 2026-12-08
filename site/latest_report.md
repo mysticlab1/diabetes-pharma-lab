@@ -1,6 +1,6 @@
-# 당뇨병 치료제 정보 브리핑 — 2026-12-07 12:32 KST
+# 당뇨병 치료제 정보 브리핑 — 2026-12-08 16:44 KST
 
-최근 90일 이내 자료 273건 / 마지막 수집 2026-12-07T12:32:06+09:00
+최근 90일 이내 자료 281건 / 마지막 수집 2026-12-08T16:44:41+09:00
 
 **주의:** 국내 품목·성분 시범 API는 별도 키 필요. 허가사항·급여기준 변경을 완전히 감시하지 않으며 진료·처방 판단용이 아닙니다.
 
@@ -15,6 +15,54 @@
 
 자료원: PUBMED · 논문 색인
 저널: The Libyan journal of medicine. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-07 · dapagliflozin
+[A Phase III Study to Investigate the Efficacy and Safety of Elecoglipron Alone or in Combination With Dapagliflozin Compared With Placebo in Adults With Type 2 Diabetes Mellitus](https://clinicaltrials.gov/study/NCT07662044)
+
+자료원: CTGOV · 임상시험 등록정보
+연구 등록정보: 단계=['PHASE3'], 모집상태=RECRUITING, 등록인원=800, 개입=Dapagliflozin, Dapagliflozin-matched placebo, Elecoglipron, Elecoglipron-matched placebo. 임상 효과가 입증됐다는 의미는 아님.
+
+## 2026-12-07 · dapagliflozin
+[A Phase III Study to Investigate the Efficacy and Safety of the Combination of Elecoglipron and Dapagliflozin in Adults With Type 2 Diabetes Mellitus](https://clinicaltrials.gov/study/NCT07662109)
+
+자료원: CTGOV · 임상시험 등록정보
+연구 등록정보: 단계=['PHASE3'], 모집상태=RECRUITING, 등록인원=2000, 개입=Dapagliflozin, Dapagliflozin-matched placebo, Elecoglipron, Elecoglipron-matched placebo. 임상 효과가 입증됐다는 의미는 아님.
+
+## 2026-12-07 · dapagliflozin
+[A Phase III Study to Investigate the Efficacy and Safety of Elecoglipron Compared With Placebo in Adults With Type 2 Diabetes Mellitus and Impaired Renal Function on Background Dapagliflozin](https://clinicaltrials.gov/study/NCT07662135)
+
+자료원: CTGOV · 임상시험 등록정보
+연구 등록정보: 단계=['PHASE3'], 모집상태=RECRUITING, 등록인원=900, 개입=Elecoglipron, Placebo. 임상 효과가 입증됐다는 의미는 아님.
+
+## 2026-12-07 · 경구 혈당강하제
+[Effects of sesamol on gut microbiota and metabolic profiles in type 2 diabetic rats: a metagenomic and metabolomic study.](https://pubmed.ncbi.nlm.nih.gov/43147106/)
+
+자료원: PUBMED · 논문 색인
+저널: Food & function. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-07 · 경구 혈당강하제
+[Pharmacotherapies Approved For Treatment of Youth with Type 2 Diabetes Mellitus, a Practical Review.](https://pubmed.ncbi.nlm.nih.gov/43147533/)
+
+자료원: PUBMED · 논문 색인
+저널: Paediatric drugs. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-07 · GLP-1·GIP / 경구 혈당강하제 / 기저인슐린
+[Stability and Transitions of Phenotypic Diabetes Clusters During Glucose-Lowering Therapy in the GRADE Clinical Trial.](https://pubmed.ncbi.nlm.nih.gov/43147780/)
+
+자료원: PUBMED · 논문 색인
+저널: Diabetes care. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-07 · 경구 혈당강하제
+[\[Gestational Diabetes: Guidelines from the College of French Gynecologists and Obstetricians and from the French Society of Diabetology\].](https://pubmed.ncbi.nlm.nih.gov/43148692/)
+
+자료원: PUBMED · 논문 색인
+저널: Gynecologie, obstetrique, fertilite & senologie. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-07 · GLP-1·GIP
+[Dose-Dependent Hepatotoxicity of Semaglutide-Epigallocatechin-3-Gallate Co-Administration in Rats: Biochemical, Histopathological and In Silico Evidence.](https://pubmed.ncbi.nlm.nih.gov/43149514/)
+
+자료원: PUBMED · 논문 색인
+저널: Journal of applied toxicology : JAT. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
 ## 2026-12-05 · GLP-1·GIP
 [Too much of a good thing? The influence of pre-injury BMI reduction, treatment duration, and GLP-1 potency on outcomes following hip fracture surgery.](https://pubmed.ncbi.nlm.nih.gov/43142389/)
@@ -41,7 +89,7 @@
 저널: Diabetes therapy : research, treatment and education of diabetes and related disorders. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
 ## 2026-12-05 · 경구 혈당강하제
-[Research into the efficacy mechanism and bioactive components of Erjing Prescription ameliorates type 2 diabetes via targeting IRS1/PI3K/AKT signaling pathway.](https://pubmed.ncbi.nlm.nih.gov/43143132/)
+[Research into the efficacy mechanism and bioactive components of Erjing prescription ameliorates type 2 diabetes via targeting IRS1/PI3K/AKT signaling pathway.](https://pubmed.ncbi.nlm.nih.gov/43143132/)
 
 자료원: PUBMED · 논문 색인
 저널: Archives of biochemistry and biophysics. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
@@ -172,7 +220,19 @@
 자료원: CTGOV · 임상시험 등록정보
 연구 등록정보: 단계=['PHASE1'], 모집상태=NOT_YET_RECRUITING, 등록인원=58, 개입=Dapagliflozin, IBI3032 tablets, Placebo. 임상 효과가 입증됐다는 의미는 아님.
 
-## 2026-12-02 · SGLT2 / 경구 혈당강하제
+## 2026-12-02 · dapagliflozin
+[DAPAGLIFLOZIN](https://api.fda.gov/drug/label.json?search=set_id%3A%22e17a2702-dd6b-46f9-ab7b-4f1365e0bf54%22&limit=1)
+
+자료원: OPENFDA_LABEL · 미국 라벨 버전
+성분: DAPAGLIFLOZIN. 임상 관련 라벨 항목 식별값: e78abec7ff247e. 동일 SET ID의 라벨 변경 감지용이며 국내 허가 여부/임상 조치 판단 근거가 아님.
+
+## 2026-12-02 · dapagliflozin
+[DAPAGLIFLOZIN](https://api.fda.gov/drug/label.json?search=set_id%3A%22f8faadcd-2fb5-4341-a174-0da246178de3%22&limit=1)
+
+자료원: OPENFDA_LABEL · 미국 라벨 버전
+성분: DAPAGLIFLOZIN. 임상 관련 라벨 항목 식별값: e78abec7ff247e. 동일 SET ID의 라벨 변경 감지용이며 국내 허가 여부/임상 조치 판단 근거가 아님.
+
+## 2026-12-02 · SGLT2
 [Effects of dapagliflozin versus metformin on fibroscan-derived steatosis, liver stiffness, and metabolic parameters in MASLD: A single-centre open-label randomized controlled trial.](https://pubmed.ncbi.nlm.nih.gov/43120116/)
 
 자료원: PUBMED · 논문 색인
@@ -303,63 +363,3 @@
 
 자료원: PUBMED · 논문 색인
 저널: Clinical medicine (London, England). 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-12-01 · 경구 혈당강하제
-[Abstract Supplement: Basic Science and Pathogenesis.](https://pubmed.ncbi.nlm.nih.gov/43136590/)
-
-자료원: PUBMED · 논문 색인
-저널: Alzheimer's & dementia : the journal of the Alzheimer's Association. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-11-30 · semaglutide
-[Rebalancing the Fat Content of the Heart and Muscles](https://clinicaltrials.gov/study/NCT07065383)
-
-자료원: CTGOV · 임상시험 등록정보
-연구 등록정보: 단계=['NA'], 모집상태=RECRUITING, 등록인원=60, 개입=Semaglutide administration plus dietary counselling and physical activity encouragement, Semaglutide plus a personalised and supervised program of resistance and endurance training. 임상 효과가 입증됐다는 의미는 아님.
-
-## 2026-11-30 · 경구 혈당강하제
-[Pioglitazone revisited: a systematic review and meta-analysis of cardiovascular, metabolic, and hepatic outcomes in patients with insulin resistance.](https://pubmed.ncbi.nlm.nih.gov/43111554/)
-
-자료원: PUBMED · 논문 색인
-저널: Acta diabetologica. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-11-30 · 경구 혈당강하제
-[In vitro comparative quality evaluation of different brands of metformin tablets commercially available in Saudi Arabia.](https://pubmed.ncbi.nlm.nih.gov/43112105/)
-
-자료원: PUBMED · 논문 색인
-저널: Medicine. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-11-30 · 경구 혈당강하제
-[Do SGLT2 Inhibitors Lower the Risk of Incident Depression in Type 2 Diabetes? A Systematic Review and Meta-Analysis.](https://pubmed.ncbi.nlm.nih.gov/43114934/)
-
-자료원: PUBMED · 논문 색인
-저널: Diabetes, obesity & metabolism. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-11-30 · 경구 혈당강하제
-[Evaluation of Prescribing Patterns and Glycemic Control of Different Treatment Modalities in Type 2 Diabetes Management in a Tertiary Care Teaching Hospital: A Cross-Sectional Study.](https://pubmed.ncbi.nlm.nih.gov/43115533/)
-
-자료원: PUBMED · 논문 색인
-저널: Health science reports. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-11-30 · 경구 혈당강하제
-[Metformin in Type 2 Diabetes During COVID-19: Glycaemic Control, Potential Renal Effect and Evidence of the Omicron XBB Era-A Narrative Review.](https://pubmed.ncbi.nlm.nih.gov/43121617/)
-
-자료원: PUBMED · 논문 색인
-저널: Health science reports. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-11-30 · SGLT2
-[MetaboFIMS: An Automated Workflow for Fast and Sensitive Metabolic Screening of Large Patient Cohorts.](https://pubmed.ncbi.nlm.nih.gov/43124328/)
-
-자료원: PUBMED · 논문 색인
-저널: Analytical chemistry. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-11-29 · 경구 혈당강하제
-[Mechanistic study of Sitagliptin in alleviating chronic intestinal inflammation in type 2 diabetes by regulating macrophage polarization via the gut microbiota-short-chain fatty acids.](https://pubmed.ncbi.nlm.nih.gov/43111040/)
-
-자료원: PUBMED · 논문 색인
-저널: International immunopharmacology. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-11-28 · GLP-1·GIP
-[Atrial Fibrillation in Patients Treated with Tirzepatide: A Systematic Review and Meta-analysis.](https://pubmed.ncbi.nlm.nih.gov/43106401/)
-
-자료원: PUBMED · 논문 색인
-저널: American journal of cardiovascular drugs : drugs, devices, and other interventions. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
