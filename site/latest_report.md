@@ -1,6 +1,6 @@
-# 당뇨병 치료제 정보 브리핑 — 2026-12-12 20:52 KST
+# 당뇨병 치료제 정보 브리핑 — 2026-12-13 18:40 KST
 
-최근 90일 이내 자료 300건 / 마지막 수집 2026-12-12T20:52:06+09:00
+최근 90일 이내 자료 300건 / 마지막 수집 2026-12-13T18:40:58+09:00
 
 **주의:** 국내 품목·성분 시범 API는 별도 키 필요. 허가사항·급여기준 변경을 완전히 감시하지 않으며 진료·처방 판단용이 아닙니다.
 
@@ -33,6 +33,12 @@
 
 자료원: PUBMED · 논문 색인
 저널: International immunopharmacology. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-12 · GLP-1·GIP
+[Incretin-based therapies in COPD: metabolic comorbidity, emerging evidence, and research priorities.](https://pubmed.ncbi.nlm.nih.gov/43165701/)
+
+자료원: PUBMED · 논문 색인
+저널: Expert review of respiratory medicine. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
 ## 2026-12-11 · dapagliflozin
 [A Phase III Study to Investigate the Efficacy and Safety of Elecoglipron Alone or in Combination With Dapagliflozin Compared With Placebo in Adults With Type 2 Diabetes Mellitus](https://clinicaltrials.gov/study/NCT07662044)
@@ -75,12 +81,6 @@
 
 자료원: PUBMED · 논문 색인
 저널: The Journal of clinical endocrinology and metabolism. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-12-10 · GLP-1·GIP
-[Incretin-based therapies in COPD: metabolic comorbidity, emerging evidence, and research priorities.](https://pubmed.ncbi.nlm.nih.gov/43165701/)
-
-자료원: PUBMED · 논문 색인
-저널: Expert review of respiratory medicine. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
 ## 2026-12-10 · 경구 혈당강하제
 [GLP-1 receptor agonist-based therapies in women of childbearing potential: Balancing benefits and risks.](https://pubmed.ncbi.nlm.nih.gov/43166869/)
