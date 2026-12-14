@@ -1,6 +1,6 @@
-# 당뇨병 치료제 정보 브리핑 — 2026-12-13 18:40 KST
+# 당뇨병 치료제 정보 브리핑 — 2026-12-14 18:59 KST
 
-최근 90일 이내 자료 300건 / 마지막 수집 2026-12-13T18:40:58+09:00
+최근 90일 이내 자료 300건 / 마지막 수집 2026-12-14T18:59:53+09:00
 
 **주의:** 국내 품목·성분 시범 API는 별도 키 필요. 허가사항·급여기준 변경을 완전히 감시하지 않으며 진료·처방 판단용이 아닙니다.
 
@@ -34,6 +34,18 @@
 자료원: PUBMED · 논문 색인
 저널: International immunopharmacology. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
+## 2026-12-13 · GLP-1·GIP
+[A Fatal Case of Wernicke's Encephalopathy Attributed to Intractable Emesis During Tirzepatide Initiation.](https://pubmed.ncbi.nlm.nih.gov/43180481/)
+
+자료원: PUBMED · 논문 색인
+저널: The American journal of case reports. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-13 · 경구 혈당강하제
+[Design and synthesis of novel thiazolidinediones as PTP1B inhibitors: An integrated molecular docking, in vitro, in vivo, molecular dynamics, and DFT studies.](https://pubmed.ncbi.nlm.nih.gov/43181004/)
+
+자료원: PUBMED · 논문 색인
+저널: Molecular diversity. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
 ## 2026-12-12 · GLP-1·GIP
 [Incretin-based therapies in COPD: metabolic comorbidity, emerging evidence, and research priorities.](https://pubmed.ncbi.nlm.nih.gov/43165701/)
 
@@ -63,6 +75,12 @@
 
 자료원: PUBMED · 논문 색인
 저널: Acta diabetologica. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-11 · SGLT2 / 경구 혈당강하제
+[Correction: Real-World Prescribing Patterns and Clinical Characteristics of Patients With Type 2 Diabetes Mellitus Receiving Empagliflozin-Sitagliptin-Metformin Fixed-Dose Combination Therapy.](https://pubmed.ncbi.nlm.nih.gov/43180554/)
+
+자료원: PUBMED · 논문 색인
+저널: Cureus. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
 ## 2026-12-10 · empagliflozin
 [LIGHT-MCI Trial: GLP-1 Agonist, SGLT2 Inhibitor, and DPP-4 Inhibitor for MCI Remission in Type 2 Diabetes](https://clinicaltrials.gov/study/NCT05313529)
@@ -130,13 +148,13 @@
 자료원: PUBMED · 논문 색인
 저널: Diabetes, obesity & metabolism. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
-## 2026-12-09 · 경구 혈당강하제 / 기저인슐린
+## 2026-12-09 · 기저인슐린
 [Phenotypic Diabetes Clusters and Durability of Glycemic Control With Glucose-Lowering Therapies in the GRADE Comparative Effectiveness Trial.](https://pubmed.ncbi.nlm.nih.gov/43159525/)
 
 자료원: PUBMED · 논문 색인
 저널: Diabetes care. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
-## 2026-12-09 · GLP-1·GIP / 경구 혈당강하제
+## 2026-12-09 · 경구 혈당강하제
 [Improvement of Retinal Vasculitis After GLP-1 Receptor Agonist Dose Escalation: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43163376/)
 
 자료원: PUBMED · 논문 색인
@@ -345,21 +363,3 @@
 
 자료원: PUBMED · 논문 색인
 저널: Heart, lung & circulation. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-12-03 · tirzepatide
-[A Study of EloraTZP in Adult Participants With Obesity Without Type 2 Diabetes](https://clinicaltrials.gov/study/NCT07881432)
-
-자료원: CTGOV · 임상시험 등록정보
-연구 등록정보: 단계=['PHASE3'], 모집상태=NOT_YET_RECRUITING, 등록인원=2115, 개입=Eloralintide, Placebo, Tirzepatide, eloralintide and tirzepatide. 임상 효과가 입증됐다는 의미는 아님.
-
-## 2026-12-03 · semaglutide
-[A Research Study Investigating How Well Zenagamtide at Lower Dose Levels Lowers Blood Sugar and Body Weight Compared to Semaglutide at Lower Dose Levels in People With Type 2 Diabetes Treated With Metformin, Sodium-Glucose Cotransporter 2 Inhibitors (SGLT2i), or Both](https://clinicaltrials.gov/study/NCT07931599)
-
-자료원: CTGOV · 임상시험 등록정보
-연구 등록정보: 단계=['PHASE3'], 모집상태=RECRUITING, 등록인원=1060, 개입=Placebo semaglutide, Placebo zenagamtide, Semaglutide, Zenagamtide. 임상 효과가 입증됐다는 의미는 아님.
-
-## 2026-12-03 · dapagliflozin
-[dapagliflozin](https://api.fda.gov/drug/label.json?search=set_id%3A%2254c8009a-b3a6-44a1-b408-797625ef33f2%22&limit=1)
-
-자료원: OPENFDA_LABEL · 미국 라벨 버전
-성분: DAPAGLIFLOZIN. 임상 관련 라벨 항목 식별값: 8f9c4ff8989f9d. 동일 SET ID의 라벨 변경 감지용이며 국내 허가 여부/임상 조치 판단 근거가 아님.
