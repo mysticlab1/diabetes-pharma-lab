@@ -1,6 +1,6 @@
-# 당뇨병 치료제 정보 브리핑 — 2026-12-16 18:51 KST
+# 당뇨병 치료제 정보 브리핑 — 2026-12-17 11:28 KST
 
-최근 90일 이내 자료 300건 / 마지막 수집 2026-12-16T18:51:44+09:00
+최근 90일 이내 자료 300건 / 마지막 수집 2026-12-17T11:28:34+09:00
 
 **주의:** 국내 품목·성분 시범 API는 별도 키 필요. 허가사항·급여기준 변경을 완전히 감시하지 않으며 진료·처방 판단용이 아닙니다.
 
@@ -27,6 +27,12 @@
 
 자료원: PUBMED · 논문 색인
 저널: The Libyan journal of medicine. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-16 · GLP-1·GIP
+[GLP-1RA medications and alopecia: evaluating risk across populations with and without diabetes.](https://pubmed.ncbi.nlm.nih.gov/43196671/)
+
+자료원: PUBMED · 논문 색인
+저널: Proceedings (Baylor University. Medical Center). 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
 ## 2026-12-15 · semaglutide
 [A Two-armed Real-world Study of Ozempic (OW Semaglutide) to Evaluate Its Adherence and Persistence Compared With Other Anti-diabetic Drugs Among Adult T2DM Patients in China](https://clinicaltrials.gov/study/NCT07456774)
@@ -81,6 +87,12 @@
 
 자료원: PUBMED · 논문 색인
 저널: Clinical therapeutics. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-15 · GLP-1·GIP
+[Cost-Effectiveness Analysis of Semaglutide 2.4 mg in Treatment of People Living with Heart Failure with Preserved Ejection Fraction and Obesity in the United Kingdom: An Adaptation of the Core Obesity Model.](https://pubmed.ncbi.nlm.nih.gov/43193774/)
+
+자료원: PUBMED · 논문 색인
+저널: PharmacoEconomics - open. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
 ## 2026-12-14 · semaglutide
 [A Research Study to Look at How Semaglutide Compared to Placebo Affects Diabetic Eye Disease in People With Type 2 Diabetes](https://clinicaltrials.gov/study/NCT03811561)
@@ -351,15 +363,3 @@
 
 자료원: PUBMED · 논문 색인
 저널: Diabetology international. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-12-05 · GLP-1·GIP
-[Too much of a good thing? The influence of pre-injury BMI reduction, treatment duration, and GLP-1 potency on outcomes following hip fracture surgery.](https://pubmed.ncbi.nlm.nih.gov/43142389/)
-
-자료원: PUBMED · 논문 색인
-저널: European journal of orthopaedic surgery & traumatology : orthopedie traumatologie. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-12-05 · GLP-1·GIP
-[Comparative review of the pharmacokinetics and pharmacodynamics of GLP-1 receptor agonists.](https://pubmed.ncbi.nlm.nih.gov/43142442/)
-
-자료원: PUBMED · 논문 색인
-저널: European journal of clinical pharmacology. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
