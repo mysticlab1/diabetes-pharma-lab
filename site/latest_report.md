@@ -1,6 +1,6 @@
-# 당뇨병 치료제 정보 브리핑 — 2026-12-18 10:30 KST
+# 당뇨병 치료제 정보 브리핑 — 2026-12-19 10:19 KST
 
-최근 90일 이내 자료 300건 / 마지막 수집 2026-12-18T10:30:05+09:00
+최근 90일 이내 자료 300건 / 마지막 수집 2026-12-19T10:19:52+09:00
 
 **주의:** 국내 품목·성분 시범 API는 별도 키 필요. 허가사항·급여기준 변경을 완전히 감시하지 않으며 진료·처방 판단용이 아닙니다.
 
@@ -27,6 +27,24 @@
 
 자료원: PUBMED · 논문 색인
 저널: The Libyan journal of medicine. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-18 · semaglutide
+[Assessing Heart and Brain Metabolism in Type II Diabetes Mellitus Patients Using Carbon-13 MRI](https://clinicaltrials.gov/study/NCT07820722)
+
+자료원: CTGOV · 임상시험 등록정보
+연구 등록정보: 단계=['EARLY_PHASE1'], 모집상태=RECRUITING, 등록인원=32, 개입=C13 Hyperpolarized pyruvate injection. 임상 효과가 입증됐다는 의미는 아님.
+
+## 2026-12-18 · GLP-1·GIP
+[FDA Approves Higher-Dose Oral Semaglutide for Type 2 Diabetes.](https://pubmed.ncbi.nlm.nih.gov/43210537/)
+
+자료원: PUBMED · 논문 색인
+저널: JAMA. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-18 · GLP-1·GIP
+[Calcium, phosphate and parathyroid hormone homeostasis during GLP-1-based pharmacotherapy: a narrative review and evidence-gap analysis.](https://pubmed.ncbi.nlm.nih.gov/43210697/)
+
+자료원: PUBMED · 논문 색인
+저널: Current medical research and opinion. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
 ## 2026-12-17 · semaglutide / tirzepatide
 [A Research Study to See How Much CagriSema Lowers Blood Sugar and Body Weight Compared to Tirzepatide in People With Type 2 Diabetes Treated With Metformin, SGLT2 Inhibitor or Both](https://clinicaltrials.gov/study/NCT06534411)
@@ -81,6 +99,12 @@
 
 자료원: PUBMED · 논문 색인
 저널: The Journal of endocrinology. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-17 · 경구 혈당강하제
+[Cardiovascular and Mortality Outcomes After Adding an SGLT2 Inhibitor Versus a GLP-1 Receptor Agonist in Metformin-Treated Type 2 Diabetes: A Target Trial Emulation in China.](https://pubmed.ncbi.nlm.nih.gov/43206297/)
+
+자료원: PUBMED · 논문 색인
+저널: Diabetes, obesity & metabolism. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
 ## 2026-12-16 · GLP-1·GIP
 [GLP-1RA medications and alopecia: evaluating risk across populations with and without diabetes.](https://pubmed.ncbi.nlm.nih.gov/43196671/)
@@ -232,7 +256,7 @@
 자료원: PUBMED · 논문 색인
 저널: Acta diabetologica. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
-## 2026-12-11 · SGLT2 / 경구 혈당강하제
+## 2026-12-11 · SGLT2
 [Correction: Real-World Prescribing Patterns and Clinical Characteristics of Patients With Type 2 Diabetes Mellitus Receiving Empagliflozin-Sitagliptin-Metformin Fixed-Dose Combination Therapy.](https://pubmed.ncbi.nlm.nih.gov/43180554/)
 
 자료원: PUBMED · 논문 색인
@@ -339,27 +363,3 @@
 
 자료원: CTGOV · 임상시험 등록정보
 연구 등록정보: 단계=['PHASE4'], 모집상태=COMPLETED, 등록인원=66, 개입=EMPA/LINA 10/5 mg QD (n=22), Gliclazide 30 mg QD/BID (N=22), LINA/EMPA 5/10 mg QD (N=22). 임상 효과가 입증됐다는 의미는 아님.
-
-## 2026-12-08 · tirzepatide
-[A Study to Evaluate the Effect of Fasting Duration and Tirzepatide Withholding on the Amount of Food and Fluid in the Stomach in Participants With Type 2 Diabetes Mellitus and Participants With Overweight or Obesity Without Type 2 Diabetes Mellitus](https://clinicaltrials.gov/study/NCT07299084)
-
-자료원: CTGOV · 임상시험 등록정보
-연구 등록정보: 단계=['PHASE1'], 모집상태=COMPLETED, 등록인원=40, 개입=Tirzepatide. 임상 효과가 입증됐다는 의미는 아님.
-
-## 2026-12-08 · semaglutide
-[Efficacy and Safety of Mazdutide in Patients With Type 2 Diabetes Mellitus and Moderate to Severe Nonalcoholic Fatty Liver Disease Previously Treated With Semaglutide](https://clinicaltrials.gov/study/NCT07713992)
-
-자료원: CTGOV · 임상시험 등록정보
-연구 등록정보: 단계=['NA'], 모집상태=RECRUITING, 등록인원=72, 개입=Mazdutide(Dual GLP-1R/GCGR Agonist), Semaglutide (1 Mg Dose). 임상 효과가 입증됐다는 의미는 아님.
-
-## 2026-12-08 · tirzepatide
-[Mounjaro](https://api.fda.gov/drug/label.json?search=set_id%3A%22d2d7da5d-ad07-4228-955f-cf7e355c8cc0%22&limit=1)
-
-자료원: OPENFDA_LABEL · 미국 라벨 버전
-성분: TIRZEPATIDE. 임상 관련 라벨 항목 식별값: 7a023eb6e45f55. 동일 SET ID의 라벨 변경 감지용이며 국내 허가 여부/임상 조치 판단 근거가 아님.
-
-## 2026-12-08 · GLP-1·GIP
-[Real-World Effectiveness and Safety of Biosynthetic Semaglutide versus Non-semaglutide Therapy during Ramadan in Type 2 Diabetes: A Prospective Cohort Study.](https://pubmed.ncbi.nlm.nih.gov/43155366/)
-
-자료원: PUBMED · 논문 색인
-저널: Diabetes therapy : research, treatment and education of diabetes and related disorders. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
