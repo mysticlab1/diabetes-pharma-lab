@@ -1,6 +1,6 @@
-# 당뇨병 치료제 정보 브리핑 — 2026-12-19 10:19 KST
+# 당뇨병 치료제 정보 브리핑 — 2026-12-20 09:59 KST
 
-최근 90일 이내 자료 300건 / 마지막 수집 2026-12-19T10:19:52+09:00
+최근 90일 이내 자료 300건 / 마지막 수집 2026-12-20T09:59:44+09:00
 
 **주의:** 국내 품목·성분 시범 API는 별도 키 필요. 허가사항·급여기준 변경을 완전히 감시하지 않으며 진료·처방 판단용이 아닙니다.
 
@@ -21,6 +21,12 @@
 
 자료원: PUBMED · 논문 색인
 저널: La Clinica terapeutica. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2027-01-01 · GLP-1·GIP
+[Role of Liraglutide on Vascular Perfusion and Cardiac Function in Type 2 Diabetes Mellitus: A Systematic Review and Meta-Analysis.](https://pubmed.ncbi.nlm.nih.gov/43213322/)
+
+자료원: PUBMED · 논문 색인
+저널: Endocrinology, diabetes & metabolism. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
 ## 2026-12-31 · GLP-1·GIP
 [Pharmacy students' knowledge and attitudes regarding GLP-1 receptor agonist adverse effects in obesity management: a cross-sectional study.](https://pubmed.ncbi.nlm.nih.gov/42886550/)
@@ -45,6 +51,12 @@
 
 자료원: PUBMED · 논문 색인
 저널: Current medical research and opinion. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-18 · 경구 혈당강하제
+[Patient-Reported Diabetes Care Processes and Medication Safety Among Adults Receiving Maintenance Hemodialysis: A Multicenter Cross-Sectional Study.](https://pubmed.ncbi.nlm.nih.gov/43212232/)
+
+자료원: PUBMED · 논문 색인
+저널: Hemodialysis international. International Symposium on Home Hemodialysis. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
 ## 2026-12-17 · semaglutide / tirzepatide
 [A Research Study to See How Much CagriSema Lowers Blood Sugar and Body Weight Compared to Tirzepatide in People With Type 2 Diabetes Treated With Metformin, SGLT2 Inhibitor or Both](https://clinicaltrials.gov/study/NCT06534411)
@@ -220,7 +232,7 @@
 자료원: PUBMED · 논문 색인
 저널: Expert review of respiratory medicine. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
-## 2026-12-12 · SGLT2 / 경구 혈당강하제
+## 2026-12-12 · SGLT2
 [Age modifies the psychiatric safety signals of GLP-1 and GIP receptor agonists: an age-stratified pharmacovigilance analysis of the FDA adverse event reporting system.](https://pubmed.ncbi.nlm.nih.gov/43186349/)
 
 자료원: PUBMED · 논문 색인
@@ -351,15 +363,3 @@
 
 자료원: PUBMED · 논문 색인
 저널: The Journal of pharmacy technology : jPT : official publication of the Association of Pharmacy Technicians. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-12-09 · GLP-1·GIP
-[Menopausal Hormone Therapy During Incretin-Based Pharmacotherapy in Women With Obesity or Type 2 Diabetes: Metabolic Evidence, Safety, and Clinical Management.](https://pubmed.ncbi.nlm.nih.gov/43169382/)
-
-자료원: PUBMED · 논문 색인
-저널: International journal of endocrinology. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-12-08 · empagliflozin
-[Renal Actions of Combined Empagliflozin and LINagliptin in Type 2 diabetES](https://clinicaltrials.gov/study/NCT03433248)
-
-자료원: CTGOV · 임상시험 등록정보
-연구 등록정보: 단계=['PHASE4'], 모집상태=COMPLETED, 등록인원=66, 개입=EMPA/LINA 10/5 mg QD (n=22), Gliclazide 30 mg QD/BID (N=22), LINA/EMPA 5/10 mg QD (N=22). 임상 효과가 입증됐다는 의미는 아님.
