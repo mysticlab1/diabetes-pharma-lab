@@ -1,6 +1,6 @@
-# 당뇨병 치료제 정보 브리핑 — 2026-12-20 09:59 KST
+# 당뇨병 치료제 정보 브리핑 — 2026-12-21 10:18 KST
 
-최근 90일 이내 자료 300건 / 마지막 수집 2026-12-20T09:59:44+09:00
+최근 90일 이내 자료 300건 / 마지막 수집 2026-12-21T10:18:05+09:00
 
 **주의:** 국내 품목·성분 시범 API는 별도 키 필요. 허가사항·급여기준 변경을 완전히 감시하지 않으며 진료·처방 판단용이 아닙니다.
 
@@ -33,6 +33,30 @@
 
 자료원: PUBMED · 논문 색인
 저널: The Libyan journal of medicine. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-20 · SGLT2
+[SGLT2 inhibitor pharmacogenomics in the Kinh Vietnamese population: a population genetics analysis of drug exposure determinants.](https://pubmed.ncbi.nlm.nih.gov/43217605/)
+
+자료원: PUBMED · 논문 색인
+저널: Pharmacogenomics. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-19 · SGLT2
+[Emergency Nursing Care of a Central Region Polymicrobial Odontogenic Brain Abscess: A Case Report Presenting with Stroke-Like Symptoms.](https://pubmed.ncbi.nlm.nih.gov/43215998/)
+
+자료원: PUBMED · 논문 색인
+저널: Journal of emergency nursing. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-19 · 경구 혈당강하제
+[Effects of metformin on blood lactate kinetics in type 2 diabetes: an exploratory study.](https://pubmed.ncbi.nlm.nih.gov/43216598/)
+
+자료원: PUBMED · 논문 색인
+저널: International journal of sports medicine. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-19 · GLP-1·GIP
+[Toxicity associated with the therapeutic and non-therapeutic use of semaglutide: A systematic review.](https://pubmed.ncbi.nlm.nih.gov/43216644/)
+
+자료원: PUBMED · 논문 색인
+저널: Toxicology and applied pharmacology. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
 ## 2026-12-18 · semaglutide
 [Assessing Heart and Brain Metabolism in Type II Diabetes Mellitus Patients Using Carbon-13 MRI](https://clinicaltrials.gov/study/NCT07820722)
@@ -339,27 +363,3 @@
 
 자료원: OPENFDA_LABEL · 미국 라벨 버전
 성분: TIRZEPATIDE. 임상 관련 라벨 항목 식별값: 0a888e4f4348b4. 동일 SET ID의 라벨 변경 감지용이며 국내 허가 여부/임상 조치 판단 근거가 아님.
-
-## 2026-12-09 · GLP-1·GIP
-[The Use of Orforglipron Versus Oral Semaglutide 25 mg for Glycaemic Control and Weight Loss in Adults With Type 2 Diabetes and Overweight or Obesity: An Indirect Treatment Comparison.](https://pubmed.ncbi.nlm.nih.gov/43156193/)
-
-자료원: PUBMED · 논문 색인
-저널: Diabetes, obesity & metabolism. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-12-09 · 기저인슐린
-[Phenotypic Diabetes Clusters and Durability of Glycemic Control With Glucose-Lowering Therapies in the GRADE Comparative Effectiveness Trial.](https://pubmed.ncbi.nlm.nih.gov/43159525/)
-
-자료원: PUBMED · 논문 색인
-저널: Diabetes care. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-12-09 · 경구 혈당강하제
-[Improvement of Retinal Vasculitis After GLP-1 Receptor Agonist Dose Escalation: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43163376/)
-
-자료원: PUBMED · 논문 색인
-저널: Case reports in ophthalmological medicine. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-12-09 · GLP-1·GIP
-[Transitioning From Tirzepatide to Semaglutide: A Real-World Evaluation in Ambulatory Care Patients.](https://pubmed.ncbi.nlm.nih.gov/43168652/)
-
-자료원: PUBMED · 논문 색인
-저널: The Journal of pharmacy technology : jPT : official publication of the Association of Pharmacy Technicians. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
