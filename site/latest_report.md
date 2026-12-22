@@ -1,6 +1,6 @@
-# 당뇨병 치료제 정보 브리핑 — 2026-12-21 10:18 KST
+# 당뇨병 치료제 정보 브리핑 — 2026-12-22 12:21 KST
 
-최근 90일 이내 자료 300건 / 마지막 수집 2026-12-21T10:18:05+09:00
+최근 90일 이내 자료 300건 / 마지막 수집 2026-12-22T12:21:08+09:00
 
 **주의:** 국내 품목·성분 시범 API는 별도 키 필요. 허가사항·급여기준 변경을 완전히 감시하지 않으며 진료·처방 판단용이 아닙니다.
 
@@ -34,11 +34,35 @@
 자료원: PUBMED · 논문 색인
 저널: The Libyan journal of medicine. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
+## 2026-12-21 · dapagliflozin
+[A Randomized, Double-blind, Multi-center, Active-controlled, Phase 3 Clinical Trial to Evaluate the Efficacy and Safety of Combination Therapy of THP-00101, THP-00102, and THP-00103 in Subjects With T2DM and Essential Hypertension](https://clinicaltrials.gov/study/NCT06647745)
+
+자료원: CTGOV · 임상시험 등록정보
+연구 등록정보: 단계=['PHASE3'], 모집상태=ACTIVE_NOT_RECRUITING, 등록인원=222, 개입=THP-00101, THP-00102, THP-00103, THP-00104, THP-00105, THP-00106. 임상 효과가 입증됐다는 의미는 아님.
+
+## 2026-12-21 · dapagliflozin / empagliflozin / semaglutide / tirzepatide
+[Clinical, Morphometric and Biochemical Effects on Adiposopathy Associated With the Use of SGLT2i and GLP-1RA in CKD](https://clinicaltrials.gov/study/NCT07309094)
+
+자료원: CTGOV · 임상시험 등록정보
+연구 등록정보: 단계=['미상'], 모집상태=RECRUITING, 등록인원=250, 개입=GLP-1 receptor agonist, Other drugs, SGLT2 inhibitor, Tirzepatide. 임상 효과가 입증됐다는 의미는 아님.
+
+## 2026-12-21 · dapagliflozin / semaglutide
+[Insulin Resistance in Type 2 Diabetes: Evaluating the Pathogenic Mechanisms of Insulin Resistance in the Myocardium and the Effects of the Treatments With GLP-1RA and SGLT2i](https://clinicaltrials.gov/study/NCT08004984)
+
+자료원: CTGOV · 임상시험 등록정보
+연구 등록정보: 단계=['PHASE4'], 모집상태=RECRUITING, 등록인원=60, 개입=Dapaglifozin, Semaglutide (Ozempic®). 임상 효과가 입증됐다는 의미는 아님.
+
 ## 2026-12-20 · SGLT2
 [SGLT2 inhibitor pharmacogenomics in the Kinh Vietnamese population: a population genetics analysis of drug exposure determinants.](https://pubmed.ncbi.nlm.nih.gov/43217605/)
 
 자료원: PUBMED · 논문 색인
 저널: Pharmacogenomics. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-20 · GLP-1·GIP
+[Effects of Semaglutide on KDIGO Risk in Participants With Type 2 Diabetes and CKD: The FLOW Trial.](https://pubmed.ncbi.nlm.nih.gov/43217956/)
+
+자료원: PUBMED · 논문 색인
+저널: American journal of kidney diseases : the official journal of the National Kidney Foundation. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
 ## 2026-12-19 · SGLT2
 [Emergency Nursing Care of a Central Region Polymicrobial Odontogenic Brain Abscess: A Case Report Presenting with Stroke-Like Symptoms.](https://pubmed.ncbi.nlm.nih.gov/43215998/)
@@ -159,6 +183,12 @@
 
 자료원: PUBMED · 논문 색인
 저널: Daru : journal of Faculty of Pharmacy, Tehran University of Medical Sciences. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-16 · 경구 혈당강하제
+[Association of Tirzepatide Use with Lower Risk of Primary Open-Angle Glaucoma in Type 2 Diabetes: A Propensity Score-Matched Real-World Cohort Study.](https://pubmed.ncbi.nlm.nih.gov/43219565/)
+
+자료원: PUBMED · 논문 색인
+저널: Clinical ophthalmology (Auckland, N.Z.). 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
 ## 2026-12-15 · semaglutide
 [A Two-armed Real-world Study of Ozempic (OW Semaglutide) to Evaluate Its Adherence and Persistence Compared With Other Anti-diabetic Drugs Among Adult T2DM Patients in China](https://clinicaltrials.gov/study/NCT07456774)
@@ -333,33 +363,3 @@
 
 자료원: PUBMED · 논문 색인
 저널: Diabetes, obesity & metabolism. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-12-09 · tirzepatide
-[Comparative Effectiveness of Tirzepatide vs Semaglutide in Participants With Type 2 Diabetes and Heart Failure With Preserved Ejection Fraction](https://clinicaltrials.gov/study/NCT06980623)
-
-자료원: CTGOV · 임상시험 등록정보
-연구 등록정보: 단계=['미상'], 모집상태=COMPLETED, 등록인원=37183, 개입=Semaglutide, Tirzepatide. 임상 효과가 입증됐다는 의미는 아님.
-
-## 2026-12-09 · dapagliflozin
-[A Study of Prusogliptin Tablets Combined With Dapagliflozin Tablets and Metformin Hydrochloride Extended Release Tablets in Type 2 Diabetes](https://clinicaltrials.gov/study/NCT07026968)
-
-자료원: CTGOV · 임상시험 등록정보
-연구 등록정보: 단계=['PHASE3'], 모집상태=COMPLETED, 등록인원=826, 개입=Prusogliptin placebo, Dapagliflozin (high dose) placebo, Dapagliflozin (low dose), plus metformin XR, Prusogliptin placebo, Dapagliflozin(high dose), Dapagliflozin (low dose) placebo, plus metformin XR, Prusogliptin, Dapagliflozin (high dose) placebo, Dapagliflozin(low dose) placebo, plus metformin XR, Prusogliptin, Dapagliflozin(high dose) placebo, Dapagliflozin (low dose), plus metformin XR, Prusogliptin, Dapagliflozin(high dose), Dapagliflozin (low dose) placebo, plus metformin XR. 임상 효과가 입증됐다는 의미는 아님.
-
-## 2026-12-09 · empagliflozin
-[EASi-PROTKT™ - A Study to Test Vicadrostat (BI 690517) Taken Together With Empagliflozin in People With Type 2 Diabetes, High Blood Pressure, and Cardiovascular Disease](https://clinicaltrials.gov/study/NCT07064473)
-
-자료원: CTGOV · 임상시험 등록정보
-연구 등록정보: 단계=['PHASE3'], 모집상태=RECRUITING, 등록인원=11800, 개입=Empagliflozin, Placebo matching Vicadrostat, Vicadrostat. 임상 효과가 입증됐다는 의미는 아님.
-
-## 2026-12-09 · semaglutide
-[AMAZE 8: A Research Study Investigating How Well the Medicine NNC0487-0111 Compared to Semaglutide Helps People With Excess Body Weight and Type 2 Diabetes Lose Weight](https://clinicaltrials.gov/study/NCT07400107)
-
-자료원: CTGOV · 임상시험 등록정보
-연구 등록정보: 단계=['PHASE3'], 모집상태=ACTIVE_NOT_RECRUITING, 등록인원=985, 개입=NNC0487-0111, Placebo (matched to NNC0487-0111), Placebo (matched to semaglutide), Semaglutide. 임상 효과가 입증됐다는 의미는 아님.
-
-## 2026-12-09 · tirzepatide
-[Zepbound](https://api.fda.gov/drug/label.json?search=set_id%3A%22487cd7e7-434c-4925-99fa-aa80b1cc776b%22&limit=1)
-
-자료원: OPENFDA_LABEL · 미국 라벨 버전
-성분: TIRZEPATIDE. 임상 관련 라벨 항목 식별값: 0a888e4f4348b4. 동일 SET ID의 라벨 변경 감지용이며 국내 허가 여부/임상 조치 판단 근거가 아님.
