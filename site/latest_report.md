@@ -1,6 +1,6 @@
-# 당뇨병 치료제 정보 브리핑 — 2026-12-22 12:21 KST
+# 당뇨병 치료제 정보 브리핑 — 2026-12-23 11:23 KST
 
-최근 90일 이내 자료 300건 / 마지막 수집 2026-12-22T12:21:08+09:00
+최근 90일 이내 자료 300건 / 마지막 수집 2026-12-23T11:23:54+09:00
 
 **주의:** 국내 품목·성분 시범 API는 별도 키 필요. 허가사항·급여기준 변경을 완전히 감시하지 않으며 진료·처방 판단용이 아닙니다.
 
@@ -34,6 +34,36 @@
 자료원: PUBMED · 논문 색인
 저널: The Libyan journal of medicine. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
+## 2026-12-22 · semaglutide
+[A Research Study to Look at How Semaglutide Compared to Placebo Affects Diabetic Eye Disease in People With Type 2 Diabetes](https://clinicaltrials.gov/study/NCT03811561)
+
+자료원: CTGOV · 임상시험 등록정보
+연구 등록정보: 단계=['PHASE3'], 모집상태=ACTIVE_NOT_RECRUITING, 등록인원=1500, 개입=Placebo (semaglutide), Semaglutide. 임상 효과가 입증됐다는 의미는 아님.
+
+## 2026-12-22 · semaglutide
+[A Research Study Comparing How Well Different Doses of the Medicine NNC0662-0419 Lower Blood Sugar in People With Type 2 Diabetes](https://clinicaltrials.gov/study/NCT07415954)
+
+자료원: CTGOV · 임상시험 등록정보
+연구 등록정보: 단계=['PHASE2'], 모집상태=ACTIVE_NOT_RECRUITING, 등록인원=270, 개입=NNC0662-0419, Placebo, Semaglutide. 임상 효과가 입증됐다는 의미는 아님.
+
+## 2026-12-22 · tirzepatide
+[AI-assisted Multi-domain Lifestyle Versus Tirzepatide for Weight Loss Maintenance in Adults With Type 2 Diabetes (AIM-MAINTAIN)](https://clinicaltrials.gov/study/NCT07555730)
+
+자료원: CTGOV · 임상시험 등록정보
+연구 등록정보: 단계=['PHASE4'], 모집상태=RECRUITING, 등록인원=400, 개입=AI assisted multi-domain lifestyle intervention, Tirzepatide. 임상 효과가 입증됐다는 의미는 아님.
+
+## 2026-12-22 · semaglutide
+[A Research Study Comparing How Well Different Doses of the Medicine UBT251 Lower Blood Sugar in People With Type 2 Diabetes](https://clinicaltrials.gov/study/NCT07668388)
+
+자료원: CTGOV · 임상시험 등록정보
+연구 등록정보: 단계=['PHASE2'], 모집상태=RECRUITING, 등록인원=300, 개입=Semaglutide, Semaglutide Placebo, UBT251, UBT251 Placebo. 임상 효과가 입증됐다는 의미는 아님.
+
+## 2026-12-22 · 경구 혈당강하제
+[Approach to the Patient: Management of type 2 diabetes across preconception and pregnancy.](https://pubmed.ncbi.nlm.nih.gov/43225069/)
+
+자료원: PUBMED · 논문 색인
+저널: The Journal of clinical endocrinology and metabolism. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
 ## 2026-12-21 · dapagliflozin
 [A Randomized, Double-blind, Multi-center, Active-controlled, Phase 3 Clinical Trial to Evaluate the Efficacy and Safety of Combination Therapy of THP-00101, THP-00102, and THP-00103 in Subjects With T2DM and Essential Hypertension](https://clinicaltrials.gov/study/NCT06647745)
 
@@ -51,6 +81,12 @@
 
 자료원: CTGOV · 임상시험 등록정보
 연구 등록정보: 단계=['PHASE4'], 모집상태=RECRUITING, 등록인원=60, 개입=Dapaglifozin, Semaglutide (Ozempic®). 임상 효과가 입증됐다는 의미는 아님.
+
+## 2026-12-21 · GLP-1·GIP
+[Tirzepatide Versus Semaglutide in Patients with Type 2 Diabetes and Peripheral Artery Disease.](https://pubmed.ncbi.nlm.nih.gov/43223435/)
+
+자료원: PUBMED · 논문 색인
+저널: The American journal of medicine. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
 ## 2026-12-20 · SGLT2
 [SGLT2 inhibitor pharmacogenomics in the Kinh Vietnamese population: a population genetics analysis of drug exposure determinants.](https://pubmed.ncbi.nlm.nih.gov/43217605/)
@@ -197,18 +233,12 @@
 연구 등록정보: 단계=['미상'], 모집상태=COMPLETED, 등록인원=185478, 개입=. 임상 효과가 입증됐다는 의미는 아님.
 
 ## 2026-12-15 · semaglutide
-[A Research Study Comparing How Well Different Doses of the Medicine UBT251 Lower Blood Sugar in People With Type 2 Diabetes](https://clinicaltrials.gov/study/NCT07668388)
-
-자료원: CTGOV · 임상시험 등록정보
-연구 등록정보: 단계=['PHASE2'], 모집상태=RECRUITING, 등록인원=300, 개입=Semaglutide, Semaglutide Placebo, UBT251, UBT251 Placebo. 임상 효과가 입증됐다는 의미는 아님.
-
-## 2026-12-15 · semaglutide
 [A Research Study Investigating How Well Zenagamtide at Lower Dose Levels Lowers Blood Sugar and Body Weight Compared to Semaglutide at Lower Dose Levels in People With Type 2 Diabetes Treated With Metformin, Sodium-Glucose Cotransporter 2 Inhibitors (SGLT2i), or Both](https://clinicaltrials.gov/study/NCT07931599)
 
 자료원: CTGOV · 임상시험 등록정보
 연구 등록정보: 단계=['PHASE3'], 모집상태=RECRUITING, 등록인원=1060, 개입=Placebo semaglutide, Placebo zenagamtide, Semaglutide, Zenagamtide. 임상 효과가 입증됐다는 의미는 아님.
 
-## 2026-12-15 · semaglutide / tirzepatide
+## 2026-12-15 · tirzepatide
 [Cardiovascular Risk After Stopping GLP-1 Therapy](https://clinicaltrials.gov/study/NCT07994675)
 
 자료원: CTGOV · 임상시험 등록정보
@@ -249,12 +279,6 @@
 
 자료원: PUBMED · 논문 색인
 저널: PharmacoEconomics - open. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-12-14 · semaglutide
-[A Research Study to Look at How Semaglutide Compared to Placebo Affects Diabetic Eye Disease in People With Type 2 Diabetes](https://clinicaltrials.gov/study/NCT03811561)
-
-자료원: CTGOV · 임상시험 등록정보
-연구 등록정보: 단계=['PHASE3'], 모집상태=ACTIVE_NOT_RECRUITING, 등록인원=1500, 개입=Placebo (semaglutide), Semaglutide. 임상 효과가 입증됐다는 의미는 아님.
 
 ## 2026-12-14 · GLP-1·GIP
 [\[From glycemic control to weight management: a historical examination of semaglutide's expanding therapeutic uses and their implications\].](https://pubmed.ncbi.nlm.nih.gov/43187187/)
@@ -339,27 +363,3 @@
 
 자료원: CTGOV · 임상시험 등록정보
 연구 등록정보: 단계=['PHASE2'], 모집상태=RECRUITING, 등록인원=330, 개입=Placebo, Semaglutide, Tifeglipron. 임상 효과가 입증됐다는 의미는 아님.
-
-## 2026-12-10 · 경구 혈당강하제
-[Correction to: "Renal Protective Effect of Metformin in Type 2 Diabetes Patients".](https://pubmed.ncbi.nlm.nih.gov/43165001/)
-
-자료원: PUBMED · 논문 색인
-저널: The Journal of clinical endocrinology and metabolism. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-12-10 · 경구 혈당강하제
-[GLP-1 receptor agonist-based therapies in women of childbearing potential: Balancing benefits and risks.](https://pubmed.ncbi.nlm.nih.gov/43166869/)
-
-자료원: PUBMED · 논문 색인
-저널: Annales d'endocrinologie. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-12-10 · GLP-1·GIP
-[Annual Total eGFR Slope and Cardiovascular and Kidney Outcomes of Semaglutide in Adults With and Without Type 2 Diabetes: A Systematic Review and Meta-Analysis of Randomised Controlled Trials.](https://pubmed.ncbi.nlm.nih.gov/43168141/)
-
-자료원: PUBMED · 논문 색인
-저널: Diabetes, obesity & metabolism. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-12-10 · GLP-1·GIP
-[Early Response to Semaglutide in Individuals With Initial Low Response to a Structured Meal Replacement Intervention: A Retrospective Cohort Study.](https://pubmed.ncbi.nlm.nih.gov/43168165/)
-
-자료원: PUBMED · 논문 색인
-저널: Diabetes, obesity & metabolism. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
