@@ -1,6 +1,6 @@
-# 당뇨병 치료제 정보 브리핑 — 2026-12-24 11:40 KST
+# 당뇨병 치료제 정보 브리핑 — 2026-12-25 11:36 KST
 
-최근 90일 이내 자료 300건 / 마지막 수집 2026-12-24T11:40:21+09:00
+최근 90일 이내 자료 300건 / 마지막 수집 2026-12-25T11:36:19+09:00
 
 **주의:** 국내 품목·성분 시범 API는 별도 키 필요. 허가사항·급여기준 변경을 완전히 감시하지 않으며 진료·처방 판단용이 아닙니다.
 
@@ -63,6 +63,24 @@
 
 자료원: PUBMED · 논문 색인
 저널: Clinical drug investigation. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-23 · 경구 혈당강하제
+[Metformin can improve cognitive deficits in diabetes via neuronal eukaryotic translation initiation.](https://pubmed.ncbi.nlm.nih.gov/43233730/)
+
+자료원: PUBMED · 논문 색인
+저널: Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-23 · 기저인슐린
+[Efficacy and Safety of Weekly Basal Insulin Efsitora Alfa Compared With Once-Daily Basal Insulin in Participants With Type 2 Diabetes From the QWINT-1 to -4 Phase 3 Trials: Analysis by GLP-1 RA Use.](https://pubmed.ncbi.nlm.nih.gov/43234223/)
+
+자료원: PUBMED · 논문 색인
+저널: Endocrine practice : official journal of the American College of Endocrinology and the American Association of Clinical Endocrinologists. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-23 · SGLT2 / 경구 혈당강하제
+[Empagliflozin-associated head tremor-a reversible and rechallenge-positive adverse reaction: case report.](https://pubmed.ncbi.nlm.nih.gov/43234384/)
+
+자료원: PUBMED · 논문 색인
+저널: European journal of hospital pharmacy : science and practice. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
 ## 2026-12-22 · semaglutide
 [A Research Study to Look at How Semaglutide Compared to Placebo Affects Diabetic Eye Disease in People With Type 2 Diabetes](https://clinicaltrials.gov/study/NCT03811561)
@@ -316,7 +334,7 @@
 자료원: PUBMED · 논문 색인
 저널: PharmacoEconomics - open. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
-## 2026-12-15 · SGLT2 / 경구 혈당강하제
+## 2026-12-15 · SGLT2
 [Short-term Intraocular Pressure and Anterior Segment Changes after Empagliflozin Plus Metformin versus Metformin in Newly Diagnosed Type 2 Diabetes.](https://pubmed.ncbi.nlm.nih.gov/43229838/)
 
 자료원: PUBMED · 논문 색인
@@ -327,6 +345,12 @@
 
 자료원: PUBMED · 논문 색인
 저널: Zhejiang da xue xue bao. Yi xue ban = Journal of Zhejiang University. Medical sciences. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-14 · SGLT2
+[Obesity-Related Glomerulopathy and Newly Diagnosed Type 2 Diabetes in Advanced CKD: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43239375/)
+
+자료원: PUBMED · 논문 색인
+저널: Reports (MDPI). 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
 ## 2026-12-13 · GLP-1·GIP
 [A Fatal Case of Wernicke's Encephalopathy Attributed to Intractable Emesis During Tirzepatide Initiation.](https://pubmed.ncbi.nlm.nih.gov/43180481/)
@@ -339,27 +363,3 @@
 
 자료원: PUBMED · 논문 색인
 저널: Molecular diversity. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-12-13 · 경구 혈당강하제
-[DNA methylation: A promising epigenetic biomarker for risk prediction and therapeutic response in diabetes and obesity.](https://pubmed.ncbi.nlm.nih.gov/43181974/)
-
-자료원: PUBMED · 논문 색인
-저널: Journal of internal medicine. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-12-12 · GLP-1·GIP
-[Incretin-based therapies in COPD: metabolic comorbidity, emerging evidence, and research priorities.](https://pubmed.ncbi.nlm.nih.gov/43165701/)
-
-자료원: PUBMED · 논문 색인
-저널: Expert review of respiratory medicine. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-12-12 · SGLT2
-[Age modifies the psychiatric safety signals of GLP-1 and GIP receptor agonists: an age-stratified pharmacovigilance analysis of the FDA adverse event reporting system.](https://pubmed.ncbi.nlm.nih.gov/43186349/)
-
-자료원: PUBMED · 논문 색인
-저널: Psychiatry research. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-12-11 · dapagliflozin
-[A Phase III Study to Investigate the Efficacy and Safety of Elecoglipron Alone or in Combination With Dapagliflozin Compared With Placebo in Adults With Type 2 Diabetes Mellitus](https://clinicaltrials.gov/study/NCT07662044)
-
-자료원: CTGOV · 임상시험 등록정보
-연구 등록정보: 단계=['PHASE3'], 모집상태=RECRUITING, 등록인원=800, 개입=Dapagliflozin, Dapagliflozin-matched placebo, Elecoglipron, Elecoglipron-matched placebo. 임상 효과가 입증됐다는 의미는 아님.
