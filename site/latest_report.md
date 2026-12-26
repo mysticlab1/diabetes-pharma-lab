@@ -1,6 +1,6 @@
-# 당뇨병 치료제 정보 브리핑 — 2026-12-25 11:36 KST
+# 당뇨병 치료제 정보 브리핑 — 2026-12-26 11:21 KST
 
-최근 90일 이내 자료 300건 / 마지막 수집 2026-12-25T11:36:19+09:00
+최근 90일 이내 자료 300건 / 마지막 수집 2026-12-26T11:21:37+09:00
 
 **주의:** 국내 품목·성분 시범 API는 별도 키 필요. 허가사항·급여기준 변경을 완전히 감시하지 않으며 진료·처방 판단용이 아닙니다.
 
@@ -39,6 +39,18 @@
 
 자료원: PUBMED · 논문 색인
 저널: The Libyan journal of medicine. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-24 · 경구 혈당강하제
+[Prescribing pattern and trajectories in type 2 diabetes in Jordan: a multi-center retrospective cohort study, 2015-2025.](https://pubmed.ncbi.nlm.nih.gov/43240643/)
+
+자료원: PUBMED · 논문 색인
+저널: Diabetes research and clinical practice. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-24 · 경구 혈당강하제
+[Taurine alleviates type 2 diabetes in db/db mice with gut microbiota remodeling and attenuated oxidative and inflammatory stress.](https://pubmed.ncbi.nlm.nih.gov/43240762/)
+
+자료원: PUBMED · 논문 색인
+저널: The Journal of nutritional biochemistry. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
 ## 2026-12-23 · GLP-1·GIP
 [Why Do Patients With Type 2 Diabetes Lose Less Weight on GLP-1s? Quantifying the Potential Effects of Improved Glycemia.](https://pubmed.ncbi.nlm.nih.gov/43230512/)
@@ -244,6 +256,12 @@
 자료원: OPENFDA_LABEL · 미국 라벨 버전
 성분: TIRZEPATIDE. 임상 관련 라벨 항목 식별값: 63214bd3a2edd9. 동일 SET ID의 라벨 변경 감지용이며 국내 허가 여부/임상 조치 판단 근거가 아님.
 
+## 2026-12-17 · semaglutide
+[GLEMWAY](https://api.fda.gov/drug/label.json?search=set_id%3A%2274b84f50-f8c6-43f9-97a0-5e3f83b4990e%22&limit=1)
+
+자료원: OPENFDA_LABEL · 미국 라벨 버전
+성분: SEMAGLUTIDE, CAGRILINTIDE. 임상 관련 라벨 항목 식별값: 0623f22f532a33. 동일 SET ID의 라벨 변경 감지용이며 국내 허가 여부/임상 조치 판단 근거가 아님.
+
 ## 2026-12-17 · GLP-1·GIP
 [Starvation Ketoacidosis Caused by Off-Label Use of Tirzepatide in Non-Obese Patients Without Diabetes: Two Cases and a Literature Review.](https://pubmed.ncbi.nlm.nih.gov/43199139/)
 
@@ -345,21 +363,3 @@
 
 자료원: PUBMED · 논문 색인
 저널: Zhejiang da xue xue bao. Yi xue ban = Journal of Zhejiang University. Medical sciences. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-12-14 · SGLT2
-[Obesity-Related Glomerulopathy and Newly Diagnosed Type 2 Diabetes in Advanced CKD: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43239375/)
-
-자료원: PUBMED · 논문 색인
-저널: Reports (MDPI). 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-12-13 · GLP-1·GIP
-[A Fatal Case of Wernicke's Encephalopathy Attributed to Intractable Emesis During Tirzepatide Initiation.](https://pubmed.ncbi.nlm.nih.gov/43180481/)
-
-자료원: PUBMED · 논문 색인
-저널: The American journal of case reports. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-12-13 · 경구 혈당강하제
-[Design and synthesis of novel thiazolidinediones as PTP1B inhibitors: An integrated molecular docking, in vitro, in vivo, molecular dynamics, and DFT studies.](https://pubmed.ncbi.nlm.nih.gov/43181004/)
-
-자료원: PUBMED · 논문 색인
-저널: Molecular diversity. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
