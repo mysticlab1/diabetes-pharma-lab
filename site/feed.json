@@ -1,31 +1,31 @@
 {
-  "generated_at_kst": "2026-12-29T13:14:00+09:00",
-  "last_collection_kst": "2026-12-29T13:14:00+09:00",
+  "generated_at_kst": "2026-12-30T11:42:58+09:00",
+  "last_collection_kst": "2026-12-30T11:42:58+09:00",
   "source_health": [
     {
       "source": "PubMed",
       "result": "ok",
-      "ran_at": "2026-12-29T13:13:55+09:00"
+      "ran_at": "2026-12-30T11:42:53+09:00"
     },
     {
       "source": "ClinicalTrials.gov",
       "result": "ok",
-      "ran_at": "2026-12-29T13:13:57+09:00"
+      "ran_at": "2026-12-30T11:42:54+09:00"
     },
     {
       "source": "openFDA labels",
       "result": "ok",
-      "ran_at": "2026-12-29T13:14:00+09:00"
+      "ran_at": "2026-12-30T11:42:58+09:00"
     },
     {
       "source": "식약처 품목정보",
       "result": "NOT_CONFIGURED",
-      "ran_at": "2026-12-29T13:13:50+09:00"
+      "ran_at": "2026-12-30T11:42:49+09:00"
     },
     {
       "source": "심평원 성분정보",
       "result": "NOT_CONFIGURED",
-      "ran_at": "2026-12-29T13:13:50+09:00"
+      "ran_at": "2026-12-30T11:42:49+09:00"
     }
   ],
   "limitations": [
@@ -58,7 +58,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43244526/",
       "summary": "저널: Clinical obesity. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.",
       "first_seen": "2026-12-29T13:13:55+09:00",
-      "last_seen": "2026-12-29T13:13:55+09:00"
+      "last_seen": "2026-12-30T11:42:53+09:00"
     },
     {
       "provider": "PUBMED",
@@ -71,7 +71,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43198650/",
       "summary": "저널: European journal of pharmacology. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.",
       "first_seen": "2026-12-18T10:30:01+09:00",
-      "last_seen": "2026-12-29T13:13:55+09:00"
+      "last_seen": "2026-12-30T11:42:53+09:00"
     },
     {
       "provider": "PUBMED",
@@ -110,7 +110,20 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43213322/",
       "summary": "저널: Endocrinology, diabetes & metabolism. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.",
       "first_seen": "2026-12-20T09:59:41+09:00",
-      "last_seen": "2026-12-29T13:13:55+09:00"
+      "last_seen": "2026-12-30T11:42:53+09:00"
+    },
+    {
+      "provider": "PUBMED",
+      "uid": "43251274",
+      "drug": "GLP-1·GIP / 경구 혈당강하제",
+      "kind": "논문 색인",
+      "event_date": "2027-01-01",
+      "status": "서지정보 등록 (연구결과 검증 전)",
+      "title": "Inverse Pharmacovigilance Signals of Psoriasis Associated With Incretin-related Drugs: A Disproportionality Analysis of the FDA Adverse Event Reporting System.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43251274/",
+      "summary": "저널: In vivo (Athens, Greece). 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.",
+      "first_seen": "2026-12-30T11:42:53+09:00",
+      "last_seen": "2026-12-30T11:42:53+09:00"
     },
     {
       "provider": "PUBMED",
@@ -127,6 +140,32 @@
     },
     {
       "provider": "CTGOV",
+      "uid": "NCT04795531",
+      "drug": "insulin icodec",
+      "kind": "임상시험 등록정보",
+      "event_date": "2026-12-29",
+      "status": "COMPLETED",
+      "title": "A Research Study to Compare Two Types of Insulin, a New Insulin, Insulin Icodec and an Available Insulin, Insulin Degludec, in People With Type 2 Diabetes Who Have Not Used Insulin Before (ONWARDS 3)",
+      "url": "https://clinicaltrials.gov/study/NCT04795531",
+      "summary": "연구 등록정보: 단계=['PHASE3'], 모집상태=COMPLETED, 등록인원=588, 개입=Insulin degludec, Insulin icodec, Placebo insulin degludec, Placebo insulin icodec. 임상 효과가 입증됐다는 의미는 아님.",
+      "first_seen": "2026-10-30T17:18:04+09:00",
+      "last_seen": "2026-12-30T11:42:54+09:00"
+    },
+    {
+      "provider": "PUBMED",
+      "uid": "43253093",
+      "drug": "GLP-1·GIP",
+      "kind": "논문 색인",
+      "event_date": "2026-12-29",
+      "status": "서지정보 등록 (연구결과 검증 전)",
+      "title": "Oral semaglutide and cardiovascular protection: the weight of glycemic control.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43253093/",
+      "summary": "저널: The Journal of clinical endocrinology and metabolism. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.",
+      "first_seen": "2026-12-30T11:42:53+09:00",
+      "last_seen": "2026-12-30T11:42:53+09:00"
+    },
+    {
+      "provider": "CTGOV",
       "uid": "NCT05970237",
       "drug": "dapagliflozin",
       "kind": "임상시험 등록정보",
@@ -136,7 +175,7 @@
       "url": "https://clinicaltrials.gov/study/NCT05970237",
       "summary": "연구 등록정보: 단계=['미상'], 모집상태=COMPLETED, 등록인원=8420, 개입=. 임상 효과가 입증됐다는 의미는 아님.",
       "first_seen": "2026-12-29T13:13:57+09:00",
-      "last_seen": "2026-12-29T13:13:57+09:00"
+      "last_seen": "2026-12-30T11:42:54+09:00"
     },
     {
       "provider": "CTGOV",
@@ -149,7 +188,7 @@
       "url": "https://clinicaltrials.gov/study/NCT06609356",
       "summary": "연구 등록정보: 단계=['EARLY_PHASE1'], 모집상태=RECRUITING, 등록인원=27, 개입=Placebo, Sodium Glucose Co-transporter 2 (SGLT2) Inhibitor, Study Visit 1, Study Visit 2. 임상 효과가 입증됐다는 의미는 아님.",
       "first_seen": "2026-12-29T13:13:57+09:00",
-      "last_seen": "2026-12-29T13:13:57+09:00"
+      "last_seen": "2026-12-30T11:42:54+09:00"
     },
     {
       "provider": "CTGOV",
@@ -162,7 +201,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07064473",
       "summary": "연구 등록정보: 단계=['PHASE3'], 모집상태=RECRUITING, 등록인원=11800, 개입=Empagliflozin, Placebo matching Vicadrostat, Vicadrostat. 임상 효과가 입증됐다는 의미는 아님.",
       "first_seen": "2026-10-30T17:18:04+09:00",
-      "last_seen": "2026-12-29T13:13:57+09:00"
+      "last_seen": "2026-12-30T11:42:54+09:00"
     },
     {
       "provider": "CTGOV",
@@ -175,7 +214,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07662213",
       "summary": "연구 등록정보: 단계=['PHASE3'], 모집상태=RECRUITING, 등록인원=1200, 개입=Elecoglipron, Semaglutide. 임상 효과가 입증됐다는 의미는 아님.",
       "first_seen": "2026-10-30T17:18:04+09:00",
-      "last_seen": "2026-12-29T13:13:57+09:00"
+      "last_seen": "2026-12-30T11:42:54+09:00"
     },
     {
       "provider": "CTGOV",
@@ -188,7 +227,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07796477",
       "summary": "연구 등록정보: 단계=['PHASE2'], 모집상태=RECRUITING, 등록인원=240, 개입=SYH2069 Injection (group 1), SYH2069 Injection (group 2), SYH2069 Injection (group 3), SYH2069 Injection (group 4), SYH2069 Injection placebo, Tirzepatide Injection 15mg. 임상 효과가 입증됐다는 의미는 아님.",
       "first_seen": "2026-12-29T13:13:57+09:00",
-      "last_seen": "2026-12-29T13:13:57+09:00"
+      "last_seen": "2026-12-30T11:42:54+09:00"
     },
     {
       "provider": "PUBMED",
@@ -201,7 +240,20 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43244333/",
       "summary": "저널: BJPsych open. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.",
       "first_seen": "2026-12-29T13:13:55+09:00",
-      "last_seen": "2026-12-29T13:13:55+09:00"
+      "last_seen": "2026-12-30T11:42:53+09:00"
+    },
+    {
+      "provider": "PUBMED",
+      "uid": "43251461",
+      "drug": "경구 혈당강하제",
+      "kind": "논문 색인",
+      "event_date": "2026-12-28",
+      "status": "서지정보 등록 (연구결과 검증 전)",
+      "title": "Can Modulating AMPK and mTOR Signalling Pathways Improve T Cell Function in Metabolic Disease?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43251461/",
+      "summary": "저널: Diabetes, obesity & metabolism. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.",
+      "first_seen": "2026-12-30T11:42:53+09:00",
+      "last_seen": "2026-12-30T11:42:53+09:00"
     },
     {
       "provider": "PUBMED",
@@ -214,7 +266,33 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43244184/",
       "summary": "저널: International journal of stroke : official journal of the International Stroke Society. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.",
       "first_seen": "2026-12-29T13:13:55+09:00",
-      "last_seen": "2026-12-29T13:13:55+09:00"
+      "last_seen": "2026-12-30T11:42:53+09:00"
+    },
+    {
+      "provider": "OPENFDA_LABEL",
+      "uid": "adec4fd2-6858-4c99-91d4-531f5f2a2d79",
+      "drug": "semaglutide",
+      "kind": "미국 라벨 버전",
+      "event_date": "2026-12-24",
+      "status": "미국 라벨 데이터 (동일 SET ID 기준)",
+      "title": "Ozempic",
+      "url": "https://api.fda.gov/drug/label.json?search=set_id%3A%22adec4fd2-6858-4c99-91d4-531f5f2a2d79%22&limit=1",
+      "summary": "성분: SEMAGLUTIDE. 임상 관련 라벨 항목 식별값: 20845c74e9aa34. 동일 SET ID의 라벨 변경 감지용이며 국내 허가 여부/임상 조치 판단 근거가 아님.",
+      "first_seen": "2026-12-30T11:42:58+09:00",
+      "last_seen": "2026-12-30T11:42:58+09:00"
+    },
+    {
+      "provider": "OPENFDA_LABEL",
+      "uid": "ee06186f-2aa3-4990-a760-757579d8f77b",
+      "drug": "semaglutide",
+      "kind": "미국 라벨 버전",
+      "event_date": "2026-12-24",
+      "status": "미국 라벨 데이터 (동일 SET ID 기준)",
+      "title": "WEGOVY",
+      "url": "https://api.fda.gov/drug/label.json?search=set_id%3A%22ee06186f-2aa3-4990-a760-757579d8f77b%22&limit=1",
+      "summary": "성분: SEMAGLUTIDE. 임상 관련 라벨 항목 식별값: 0c49186d4322de. 동일 SET ID의 라벨 변경 감지용이며 국내 허가 여부/임상 조치 판단 근거가 아님.",
+      "first_seen": "2026-12-30T11:42:58+09:00",
+      "last_seen": "2026-12-30T11:42:58+09:00"
     },
     {
       "provider": "PUBMED",
@@ -227,7 +305,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43240643/",
       "summary": "저널: Diabetes research and clinical practice. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.",
       "first_seen": "2026-12-26T11:21:32+09:00",
-      "last_seen": "2026-12-29T13:13:55+09:00"
+      "last_seen": "2026-12-30T11:42:53+09:00"
     },
     {
       "provider": "PUBMED",
@@ -240,7 +318,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43240762/",
       "summary": "저널: The Journal of nutritional biochemistry. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.",
       "first_seen": "2026-12-26T11:21:32+09:00",
-      "last_seen": "2026-12-29T13:13:55+09:00"
+      "last_seen": "2026-12-30T11:42:53+09:00"
     },
     {
       "provider": "OPENFDA_LABEL",
@@ -253,7 +331,7 @@
       "url": "https://api.fda.gov/drug/label.json?search=set_id%3A%2227f15fac-7d98-4114-a2ec-92494a91da98%22&limit=1",
       "summary": "성분: SEMAGLUTIDE. 임상 관련 라벨 항목 식별값: fbef44d295e12b. 동일 SET ID의 라벨 변경 감지용이며 국내 허가 여부/임상 조치 판단 근거가 아님.",
       "first_seen": "2026-10-30T17:18:07+09:00",
-      "last_seen": "2026-12-29T13:14:00+09:00"
+      "last_seen": "2026-12-30T11:42:58+09:00"
     },
     {
       "provider": "PUBMED",
@@ -331,7 +409,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43234223/",
       "summary": "저널: Endocrine practice : official journal of the American College of Endocrinology and the American Association of Clinical Endocrinologists. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.",
       "first_seen": "2026-12-25T11:36:15+09:00",
-      "last_seen": "2026-12-29T13:13:55+09:00"
+      "last_seen": "2026-12-30T11:42:53+09:00"
     },
     {
       "provider": "PUBMED",
@@ -344,7 +422,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43234384/",
       "summary": "저널: European journal of hospital pharmacy : science and practice. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.",
       "first_seen": "2026-12-25T11:36:15+09:00",
-      "last_seen": "2026-12-29T13:13:55+09:00"
+      "last_seen": "2026-12-30T11:42:53+09:00"
     },
     {
       "provider": "PUBMED",
@@ -357,7 +435,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43249486/",
       "summary": "저널: Diabetes, metabolic syndrome and obesity : targets and therapy. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.",
       "first_seen": "2026-12-29T13:13:55+09:00",
-      "last_seen": "2026-12-29T13:13:55+09:00"
+      "last_seen": "2026-12-30T11:42:53+09:00"
     },
     {
       "provider": "CTGOV",
@@ -370,7 +448,7 @@
       "url": "https://clinicaltrials.gov/study/NCT03811561",
       "summary": "연구 등록정보: 단계=['PHASE3'], 모집상태=ACTIVE_NOT_RECRUITING, 등록인원=1500, 개입=Placebo (semaglutide), Semaglutide. 임상 효과가 입증됐다는 의미는 아님.",
       "first_seen": "2026-12-16T01:02:13+09:00",
-      "last_seen": "2026-12-29T13:13:57+09:00"
+      "last_seen": "2026-12-30T11:42:54+09:00"
     },
     {
       "provider": "CTGOV",
@@ -383,7 +461,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07415954",
       "summary": "연구 등록정보: 단계=['PHASE2'], 모집상태=ACTIVE_NOT_RECRUITING, 등록인원=270, 개입=NNC0662-0419, Placebo, Semaglutide. 임상 효과가 입증됐다는 의미는 아님.",
       "first_seen": "2026-12-23T11:23:49+09:00",
-      "last_seen": "2026-12-29T13:13:57+09:00"
+      "last_seen": "2026-12-30T11:42:54+09:00"
     },
     {
       "provider": "CTGOV",
@@ -396,7 +474,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07555730",
       "summary": "연구 등록정보: 단계=['PHASE4'], 모집상태=RECRUITING, 등록인원=400, 개입=AI assisted multi-domain lifestyle intervention, Tirzepatide. 임상 효과가 입증됐다는 의미는 아님.",
       "first_seen": "2026-12-23T11:23:49+09:00",
-      "last_seen": "2026-12-29T13:13:57+09:00"
+      "last_seen": "2026-12-30T11:42:54+09:00"
     },
     {
       "provider": "CTGOV",
@@ -409,7 +487,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07668388",
       "summary": "연구 등록정보: 단계=['PHASE2'], 모집상태=RECRUITING, 등록인원=300, 개입=Semaglutide, Semaglutide Placebo, UBT251, UBT251 Placebo. 임상 효과가 입증됐다는 의미는 아님.",
       "first_seen": "2026-12-03T02:28:20+09:00",
-      "last_seen": "2026-12-29T13:13:57+09:00"
+      "last_seen": "2026-12-30T11:42:54+09:00"
     },
     {
       "provider": "OPENFDA_LABEL",
@@ -422,7 +500,7 @@
       "url": "https://api.fda.gov/drug/label.json?search=set_id%3A%225901de5c-fce4-4813-a8a5-141d1dba6b42%22&limit=1",
       "summary": "성분: DAPAGLIFLOZIN. 임상 관련 라벨 항목 식별값: e78abec7ff247e. 동일 SET ID의 라벨 변경 감지용이며 국내 허가 여부/임상 조치 판단 근거가 아님.",
       "first_seen": "2026-12-29T13:14:00+09:00",
-      "last_seen": "2026-12-29T13:14:00+09:00"
+      "last_seen": "2026-12-30T11:42:58+09:00"
     },
     {
       "provider": "PUBMED",
@@ -448,7 +526,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43228398/",
       "summary": "저널: BMJ medicine. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.",
       "first_seen": "2026-12-24T11:40:17+09:00",
-      "last_seen": "2026-12-29T13:13:55+09:00"
+      "last_seen": "2026-12-30T11:42:53+09:00"
     },
     {
       "provider": "CTGOV",
@@ -461,7 +539,7 @@
       "url": "https://clinicaltrials.gov/study/NCT06647745",
       "summary": "연구 등록정보: 단계=['PHASE3'], 모집상태=ACTIVE_NOT_RECRUITING, 등록인원=222, 개입=THP-00101, THP-00102, THP-00103, THP-00104, THP-00105, THP-00106. 임상 효과가 입증됐다는 의미는 아님.",
       "first_seen": "2026-11-10T07:57:04+09:00",
-      "last_seen": "2026-12-29T13:13:57+09:00"
+      "last_seen": "2026-12-30T11:42:54+09:00"
     },
     {
       "provider": "CTGOV",
@@ -474,7 +552,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07309094",
       "summary": "연구 등록정보: 단계=['미상'], 모집상태=RECRUITING, 등록인원=250, 개입=GLP-1 receptor agonist, Other drugs, SGLT2 inhibitor, Tirzepatide. 임상 효과가 입증됐다는 의미는 아님.",
       "first_seen": "2026-12-22T12:21:07+09:00",
-      "last_seen": "2026-12-29T13:13:57+09:00"
+      "last_seen": "2026-12-30T11:42:54+09:00"
     },
     {
       "provider": "CTGOV",
@@ -487,7 +565,7 @@
       "url": "https://clinicaltrials.gov/study/NCT08004984",
       "summary": "연구 등록정보: 단계=['PHASE4'], 모집상태=RECRUITING, 등록인원=60, 개입=Dapaglifozin, Semaglutide (Ozempic®). 임상 효과가 입증됐다는 의미는 아님.",
       "first_seen": "2026-12-22T12:21:07+09:00",
-      "last_seen": "2026-12-29T13:13:57+09:00"
+      "last_seen": "2026-12-30T11:42:54+09:00"
     },
     {
       "provider": "PUBMED",
@@ -513,7 +591,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43217605/",
       "summary": "저널: Pharmacogenomics. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.",
       "first_seen": "2026-12-21T10:18:02+09:00",
-      "last_seen": "2026-12-29T13:13:55+09:00"
+      "last_seen": "2026-12-30T11:42:53+09:00"
     },
     {
       "provider": "PUBMED",
@@ -539,7 +617,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43215998/",
       "summary": "저널: Journal of emergency nursing. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.",
       "first_seen": "2026-12-21T10:18:02+09:00",
-      "last_seen": "2026-12-29T13:13:55+09:00"
+      "last_seen": "2026-12-30T11:42:53+09:00"
     },
     {
       "provider": "PUBMED",
@@ -578,7 +656,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07820722",
       "summary": "연구 등록정보: 단계=['EARLY_PHASE1'], 모집상태=RECRUITING, 등록인원=32, 개입=C13 Hyperpolarized pyruvate injection. 임상 효과가 입증됐다는 의미는 아님.",
       "first_seen": "2026-12-19T10:19:49+09:00",
-      "last_seen": "2026-12-29T13:13:57+09:00"
+      "last_seen": "2026-12-30T11:42:54+09:00"
     },
     {
       "provider": "PUBMED",
@@ -630,7 +708,7 @@
       "url": "https://clinicaltrials.gov/study/NCT06534411",
       "summary": "연구 등록정보: 단계=['PHASE3'], 모집상태=COMPLETED, 등록인원=1023, 개입=Cagrilintide, Semaglutide, Tirzepatide. 임상 효과가 입증됐다는 의미는 아님.",
       "first_seen": "2026-10-30T17:18:04+09:00",
-      "last_seen": "2026-12-29T13:13:57+09:00"
+      "last_seen": "2026-12-30T11:42:54+09:00"
     },
     {
       "provider": "CTGOV",
@@ -656,7 +734,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07662109",
       "summary": "연구 등록정보: 단계=['PHASE3'], 모집상태=RECRUITING, 등록인원=2000, 개입=Dapagliflozin, Dapagliflozin-matched placebo, Elecoglipron, Elecoglipron-matched placebo. 임상 효과가 입증됐다는 의미는 아님.",
       "first_seen": "2026-10-31T07:49:20+09:00",
-      "last_seen": "2026-12-29T13:13:57+09:00"
+      "last_seen": "2026-12-30T11:42:54+09:00"
     },
     {
       "provider": "CTGOV",
@@ -669,7 +747,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07662135",
       "summary": "연구 등록정보: 단계=['PHASE3'], 모집상태=RECRUITING, 등록인원=900, 개입=Elecoglipron, Placebo. 임상 효과가 입증됐다는 의미는 아님.",
       "first_seen": "2026-12-08T16:44:37+09:00",
-      "last_seen": "2026-12-29T13:13:57+09:00"
+      "last_seen": "2026-12-30T11:42:54+09:00"
     },
     {
       "provider": "CTGOV",
@@ -682,7 +760,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07817251",
       "summary": "연구 등록정보: 단계=['PHASE3'], 모집상태=RECRUITING, 등록인원=210, 개입=CagriSema. 임상 효과가 입증됐다는 의미는 아님.",
       "first_seen": "2026-12-18T10:30:02+09:00",
-      "last_seen": "2026-12-29T13:13:57+09:00"
+      "last_seen": "2026-12-30T11:42:54+09:00"
     },
     {
       "provider": "CTGOV",
@@ -695,7 +773,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07889648",
       "summary": "연구 등록정보: 단계=['PHASE3'], 모집상태=RECRUITING, 등록인원=948, 개입=Enicepatide, Tirzepatide. 임상 효과가 입증됐다는 의미는 아님.",
       "first_seen": "2026-10-30T17:18:04+09:00",
-      "last_seen": "2026-12-29T13:13:57+09:00"
+      "last_seen": "2026-12-30T11:42:54+09:00"
     },
     {
       "provider": "CTGOV",
@@ -708,7 +786,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07902726",
       "summary": "연구 등록정보: 단계=['PHASE2'], 모집상태=NOT_YET_RECRUITING, 등록인원=20, 개입=Acetazolamide 125 mg, Acetazolamide 250 mg, Acetazolamide 62.5 mg, Dapagliflozin 10mg. 임상 효과가 입증됐다는 의미는 아님.",
       "first_seen": "2026-10-30T17:18:04+09:00",
-      "last_seen": "2026-12-29T13:13:57+09:00"
+      "last_seen": "2026-12-30T11:42:54+09:00"
     },
     {
       "provider": "OPENFDA_LABEL",
@@ -721,7 +799,7 @@
       "url": "https://api.fda.gov/drug/label.json?search=set_id%3A%22487cd7e7-434c-4925-99fa-aa80b1cc776b%22&limit=1",
       "summary": "성분: TIRZEPATIDE. 임상 관련 라벨 항목 식별값: 63214bd3a2edd9. 동일 SET ID의 라벨 변경 감지용이며 국내 허가 여부/임상 조치 판단 근거가 아님.",
       "first_seen": "2026-10-30T17:18:07+09:00",
-      "last_seen": "2026-12-29T13:14:00+09:00"
+      "last_seen": "2026-12-30T11:42:58+09:00"
     },
     {
       "provider": "OPENFDA_LABEL",
@@ -734,7 +812,7 @@
       "url": "https://api.fda.gov/drug/label.json?search=set_id%3A%2274b84f50-f8c6-43f9-97a0-5e3f83b4990e%22&limit=1",
       "summary": "성분: SEMAGLUTIDE, CAGRILINTIDE. 임상 관련 라벨 항목 식별값: 0623f22f532a33. 동일 SET ID의 라벨 변경 감지용이며 국내 허가 여부/임상 조치 판단 근거가 아님.",
       "first_seen": "2026-12-26T11:21:37+09:00",
-      "last_seen": "2026-12-29T13:14:00+09:00"
+      "last_seen": "2026-12-30T11:42:58+09:00"
     },
     {
       "provider": "PUBMED",
@@ -825,7 +903,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43249144/",
       "summary": "저널: Arthroplasty today. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.",
       "first_seen": "2026-12-29T13:13:55+09:00",
-      "last_seen": "2026-12-29T13:13:55+09:00"
+      "last_seen": "2026-12-30T11:42:53+09:00"
     },
     {
       "provider": "CTGOV",
@@ -864,7 +942,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07994675",
       "summary": "연구 등록정보: 단계=['미상'], 모집상태=ACTIVE_NOT_RECRUITING, 등록인원=3000000, 개입=Semaglutide, Tirzepatide. 임상 효과가 입증됐다는 의미는 아님.",
       "first_seen": "2026-12-16T01:02:13+09:00",
-      "last_seen": "2026-12-29T13:13:57+09:00"
+      "last_seen": "2026-12-30T11:42:54+09:00"
     },
     {
       "provider": "CTGOV",
@@ -955,7 +1033,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43229838/",
       "summary": "저널: Beyoglu eye journal. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.",
       "first_seen": "2026-12-24T11:40:17+09:00",
-      "last_seen": "2026-12-29T13:13:55+09:00"
+      "last_seen": "2026-12-30T11:42:53+09:00"
     },
     {
       "provider": "PUBMED",
@@ -981,7 +1059,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43239375/",
       "summary": "저널: Reports (MDPI). 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.",
       "first_seen": "2026-12-25T11:36:15+09:00",
-      "last_seen": "2026-12-29T13:13:55+09:00"
+      "last_seen": "2026-12-30T11:42:53+09:00"
     },
     {
       "provider": "PUBMED",
@@ -1059,7 +1137,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07662044",
       "summary": "연구 등록정보: 단계=['PHASE3'], 모집상태=RECRUITING, 등록인원=800, 개입=Dapagliflozin, Dapagliflozin-matched placebo, Elecoglipron, Elecoglipron-matched placebo. 임상 효과가 입증됐다는 의미는 아님.",
       "first_seen": "2026-12-08T16:44:37+09:00",
-      "last_seen": "2026-12-29T13:13:57+09:00"
+      "last_seen": "2026-12-30T11:42:54+09:00"
     },
     {
       "provider": "CTGOV",
@@ -1098,7 +1176,7 @@
       "url": "https://api.fda.gov/drug/label.json?search=set_id%3A%2291373924-66dc-4277-aaf2-8536e81a0e4d%22&limit=1",
       "summary": "성분: DAPAGLIFLOZIN. 임상 관련 라벨 항목 식별값: 804b75f5fe4415. 동일 SET ID의 라벨 변경 감지용이며 국내 허가 여부/임상 조치 판단 근거가 아님.",
       "first_seen": "2026-12-16T18:51:44+09:00",
-      "last_seen": "2026-12-29T13:14:00+09:00"
+      "last_seen": "2026-12-30T11:42:58+09:00"
     },
     {
       "provider": "PUBMED",
@@ -1137,7 +1215,7 @@
       "url": "https://clinicaltrials.gov/study/NCT05313529",
       "summary": "연구 등록정보: 단계=['NA'], 모집상태=COMPLETED, 등록인원=396, 개입=Empagliflozin, Linagliptin, Liraglutide. 임상 효과가 입증됐다는 의미는 아님.",
       "first_seen": "2026-12-11T20:35:15+09:00",
-      "last_seen": "2026-12-29T13:13:57+09:00"
+      "last_seen": "2026-12-30T11:42:54+09:00"
     },
     {
       "provider": "CTGOV",
@@ -1215,7 +1293,7 @@
       "url": "https://clinicaltrials.gov/study/NCT06980623",
       "summary": "연구 등록정보: 단계=['미상'], 모집상태=COMPLETED, 등록인원=37183, 개입=Semaglutide, Tirzepatide. 임상 효과가 입증됐다는 의미는 아님.",
       "first_seen": "2026-12-10T19:26:49+09:00",
-      "last_seen": "2026-12-29T13:13:57+09:00"
+      "last_seen": "2026-12-30T11:42:54+09:00"
     },
     {
       "provider": "CTGOV",
@@ -1319,7 +1397,7 @@
       "url": "https://clinicaltrials.gov/study/NCT03433248",
       "summary": "연구 등록정보: 단계=['PHASE4'], 모집상태=COMPLETED, 등록인원=66, 개입=EMPA/LINA 10/5 mg QD (n=22), Gliclazide 30 mg QD/BID (N=22), LINA/EMPA 5/10 mg QD (N=22). 임상 효과가 입증됐다는 의미는 아님.",
       "first_seen": "2026-12-09T15:46:30+09:00",
-      "last_seen": "2026-12-29T13:13:57+09:00"
+      "last_seen": "2026-12-30T11:42:54+09:00"
     },
     {
       "provider": "CTGOV",
@@ -1332,7 +1410,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07299084",
       "summary": "연구 등록정보: 단계=['PHASE1'], 모집상태=COMPLETED, 등록인원=40, 개입=Tirzepatide. 임상 효과가 입증됐다는 의미는 아님.",
       "first_seen": "2026-12-09T15:46:30+09:00",
-      "last_seen": "2026-12-29T13:13:57+09:00"
+      "last_seen": "2026-12-30T11:42:54+09:00"
     },
     {
       "provider": "CTGOV",
@@ -1358,7 +1436,7 @@
       "url": "https://api.fda.gov/drug/label.json?search=set_id%3A%22d2d7da5d-ad07-4228-955f-cf7e355c8cc0%22&limit=1",
       "summary": "성분: TIRZEPATIDE. 임상 관련 라벨 항목 식별값: 7a023eb6e45f55. 동일 SET ID의 라벨 변경 감지용이며 국내 허가 여부/임상 조치 판단 근거가 아님.",
       "first_seen": "2026-10-30T17:18:07+09:00",
-      "last_seen": "2026-12-29T13:14:00+09:00"
+      "last_seen": "2026-12-30T11:42:58+09:00"
     },
     {
       "provider": "PUBMED",
@@ -1397,7 +1475,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43249148/",
       "summary": "저널: Obesity pillars. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.",
       "first_seen": "2026-12-29T13:13:55+09:00",
-      "last_seen": "2026-12-29T13:13:55+09:00"
+      "last_seen": "2026-12-30T11:42:53+09:00"
     },
     {
       "provider": "PUBMED",
@@ -1501,7 +1579,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43217435/",
       "summary": "저널: American heart journal plus : cardiology research and practice. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.",
       "first_seen": "2026-12-21T10:18:02+09:00",
-      "last_seen": "2026-12-29T13:13:55+09:00"
+      "last_seen": "2026-12-30T11:42:53+09:00"
     },
     {
       "provider": "PUBMED",
@@ -1670,7 +1748,7 @@
       "url": "https://api.fda.gov/drug/label.json?search=set_id%3A%228253a85e-7aa5-4dac-abaa-57f0dadcdd70%22&limit=1",
       "summary": "성분: DAPAGLIFLOZIN. 임상 관련 라벨 항목 식별값: e66a66858e68cd. 동일 SET ID의 라벨 변경 감지용이며 국내 허가 여부/임상 조치 판단 근거가 아님.",
       "first_seen": "2026-12-09T15:46:34+09:00",
-      "last_seen": "2026-12-29T13:14:00+09:00"
+      "last_seen": "2026-12-30T11:42:58+09:00"
     },
     {
       "provider": "OPENFDA_LABEL",
@@ -1683,7 +1761,7 @@
       "url": "https://api.fda.gov/drug/label.json?search=set_id%3A%22ac3370ae-7057-48e7-9e04-9fb406baf81c%22&limit=1",
       "summary": "성분: DAPAGLIFLOZIN. 임상 관련 라벨 항목 식별값: e66a66858e68cd. 동일 SET ID의 라벨 변경 감지용이며 국내 허가 여부/임상 조치 판단 근거가 아님.",
       "first_seen": "2026-12-09T15:46:34+09:00",
-      "last_seen": "2026-12-29T13:14:00+09:00"
+      "last_seen": "2026-12-30T11:42:58+09:00"
     },
     {
       "provider": "PUBMED",
@@ -1748,7 +1826,7 @@
       "url": "https://api.fda.gov/drug/label.json?search=set_id%3A%2254c8009a-b3a6-44a1-b408-797625ef33f2%22&limit=1",
       "summary": "성분: DAPAGLIFLOZIN. 임상 관련 라벨 항목 식별값: 8f9c4ff8989f9d. 동일 SET ID의 라벨 변경 감지용이며 국내 허가 여부/임상 조치 판단 근거가 아님.",
       "first_seen": "2026-12-09T15:46:34+09:00",
-      "last_seen": "2026-12-29T13:14:00+09:00"
+      "last_seen": "2026-12-30T11:42:58+09:00"
     },
     {
       "provider": "OPENFDA_LABEL",
@@ -2060,7 +2138,7 @@
       "url": "https://api.fda.gov/drug/label.json?search=set_id%3A%225777b8a8-ada6-4950-8548-43a1de11f075%22&limit=1",
       "summary": "성분: EMPAGLIFLOZIN. 임상 관련 라벨 항목 식별값: 8aa963b83733c7. 동일 SET ID의 라벨 변경 감지용이며 국내 허가 여부/임상 조치 판단 근거가 아님.",
       "first_seen": "2026-12-09T15:46:34+09:00",
-      "last_seen": "2026-12-29T13:14:00+09:00"
+      "last_seen": "2026-12-30T11:42:58+09:00"
     },
     {
       "provider": "PUBMED",
@@ -2515,7 +2593,7 @@
       "url": "https://api.fda.gov/drug/label.json?search=set_id%3A%22942a82a4-cbbd-4e44-9965-8d03f767912b%22&limit=1",
       "summary": "성분: EMPAGLIFLOZIN. 임상 관련 라벨 항목 식별값: 10498873d75225. 동일 SET ID의 라벨 변경 감지용이며 국내 허가 여부/임상 조치 판단 근거가 아님.",
       "first_seen": "2026-11-28T08:09:48+09:00",
-      "last_seen": "2026-12-29T13:14:00+09:00"
+      "last_seen": "2026-12-30T11:42:58+09:00"
     },
     {
       "provider": "PUBMED",
@@ -2606,7 +2684,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07165223",
       "summary": "연구 등록정보: 단계=['PHASE3'], 모집상태=COMPLETED, 등록인원=304, 개입=GZR4, Insulin Icodec group. 임상 효과가 입증됐다는 의미는 아님.",
       "first_seen": "2026-11-24T08:05:56+09:00",
-      "last_seen": "2026-12-29T13:13:57+09:00"
+      "last_seen": "2026-12-30T11:42:54+09:00"
     },
     {
       "provider": "CTGOV",
@@ -2619,7 +2697,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07630233",
       "summary": "연구 등록정보: 단계=['PHASE1'], 모집상태=RECRUITING, 등록인원=55, 개입=Insulin Degludec Injection, Insulin Icodec Injection, Placebo, UBT38006. 임상 효과가 입증됐다는 의미는 아님.",
       "first_seen": "2026-10-30T17:18:04+09:00",
-      "last_seen": "2026-12-29T13:13:57+09:00"
+      "last_seen": "2026-12-30T11:42:54+09:00"
     },
     {
       "provider": "PUBMED",
@@ -2684,7 +2762,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43237048/",
       "summary": "저널: Cureus. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.",
       "first_seen": "2026-12-25T11:36:15+09:00",
-      "last_seen": "2026-12-29T13:13:55+09:00"
+      "last_seen": "2026-12-30T11:42:53+09:00"
     },
     {
       "provider": "PUBMED",
@@ -2931,7 +3009,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43217072/",
       "summary": "저널: Cureus. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.",
       "first_seen": "2026-12-21T10:18:02+09:00",
-      "last_seen": "2026-12-29T13:13:55+09:00"
+      "last_seen": "2026-12-30T11:42:53+09:00"
     },
     {
       "provider": "CTGOV",
@@ -3009,7 +3087,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07939750",
       "summary": "연구 등록정보: 단계=['PHASE4'], 모집상태=NOT_YET_RECRUITING, 등록인원=140, 개입=Empagliflozin (oral), Metformin, Sotagliflozin. 임상 효과가 입증됐다는 의미는 아님.",
       "first_seen": "2026-11-17T07:58:29+09:00",
-      "last_seen": "2026-12-29T13:13:57+09:00"
+      "last_seen": "2026-12-30T11:42:54+09:00"
     },
     {
       "provider": "OPENFDA_LABEL",
@@ -3139,7 +3217,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43195467/",
       "summary": "저널: Cureus. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.",
       "first_seen": "2026-12-17T11:28:31+09:00",
-      "last_seen": "2026-12-29T13:13:55+09:00"
+      "last_seen": "2026-12-30T11:42:53+09:00"
     },
     {
       "provider": "PUBMED",
@@ -3425,7 +3503,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07775846",
       "summary": "연구 등록정보: 단계=['PHASE4'], 모집상태=RECRUITING, 등록인원=820, 개입=Angiotensin Receptor Blocker (ARB), Finerenone, Finerenone Placebo, Mazdutide, Mazdutide Placebo, empagliflozin. 임상 효과가 입증됐다는 의미는 아님.",
       "first_seen": "2026-11-11T07:54:12+09:00",
-      "last_seen": "2026-12-29T13:13:57+09:00"
+      "last_seen": "2026-12-30T11:42:54+09:00"
     },
     {
       "provider": "CTGOV",
@@ -3451,7 +3529,7 @@
       "url": "https://api.fda.gov/drug/label.json?search=set_id%3A%22faf3dd6a-9cd0-39c2-0d2e-232cb3f67565%22&limit=1",
       "summary": "성분: EMPAGLIFLOZIN. 임상 관련 라벨 항목 식별값: 10498873d75225. 동일 SET ID의 라벨 변경 감지용이며 국내 허가 여부/임상 조치 판단 근거가 아님.",
       "first_seen": "2026-11-18T08:05:15+09:00",
-      "last_seen": "2026-12-29T13:14:00+09:00"
+      "last_seen": "2026-12-30T11:42:58+09:00"
     },
     {
       "provider": "PUBMED",
@@ -3855,87 +3933,17 @@
       "summary": "저널: Journal of clinical medicine. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.",
       "first_seen": "2026-11-15T07:49:17+09:00",
       "last_seen": "2026-11-22T07:53:27+09:00"
-    },
-    {
-      "provider": "CTGOV",
-      "uid": "NCT07697391",
-      "drug": "tirzepatide",
-      "kind": "임상시험 등록정보",
-      "event_date": "2026-11-04",
-      "status": "RECRUITING",
-      "title": "AI-Assisted Lifestyle Intervention Versus Tirzepatide for Obesity and Newly Diagnosed Type 2 Diabetes",
-      "url": "https://clinicaltrials.gov/study/NCT07697391",
-      "summary": "연구 등록정보: 단계=['PHASE4'], 모집상태=RECRUITING, 등록인원=285, 개입=AI-Assisted Intensive Lifestyle Intervention, Standard Lifestyle Management, Tirzepatide. 임상 효과가 입증됐다는 의미는 아님.",
-      "first_seen": "2026-11-05T07:58:05+09:00",
-      "last_seen": "2026-11-17T07:58:29+09:00"
-    },
-    {
-      "provider": "CTGOV",
-      "uid": "NCT07915596",
-      "drug": "empagliflozin",
-      "kind": "임상시험 등록정보",
-      "event_date": "2026-11-04",
-      "status": "COMPLETED",
-      "title": "Effect of Empagliflozin on Liver Fat in Patients With Type 2 Diabetes and Nonalcoholic Fatty Liver Disease",
-      "url": "https://clinicaltrials.gov/study/NCT07915596",
-      "summary": "연구 등록정보: 단계=['미상'], 모집상태=COMPLETED, 등록인원=792, 개입=Empagliflozin 10/15 mg administered orally once daily in addition to standard treatment for type 2 diabetes mellitus.. 임상 효과가 입증됐다는 의미는 아님.",
-      "first_seen": "2026-11-05T07:58:05+09:00",
-      "last_seen": "2026-12-29T13:13:57+09:00"
-    },
-    {
-      "provider": "PUBMED",
-      "uid": "42975136",
-      "drug": "SGLT2",
-      "kind": "논문 색인",
-      "event_date": "2026-11-04",
-      "status": "서지정보 등록 (연구결과 검증 전)",
-      "title": "Bexagliflozin: pharmacological profile and clinical applications of a sodium-glucose cotransporter 2 inhibitor.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42975136/",
-      "summary": "저널: Journal of basic and clinical physiology and pharmacology. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.",
-      "first_seen": "2026-11-04T07:57:35+09:00",
-      "last_seen": "2026-11-17T07:58:29+09:00"
-    },
-    {
-      "provider": "PUBMED",
-      "uid": "42979856",
-      "drug": "GLP-1·GIP",
-      "kind": "논문 색인",
-      "event_date": "2026-11-04",
-      "status": "서지정보 등록 (연구결과 검증 전)",
-      "title": "Tirzepatide for the treatment of obstructive sleep apnea: from apnea-hypopnea index reduction to cardiometabolic risk mitigation-a narrative review.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42979856/",
-      "summary": "저널: Multidisciplinary respiratory medicine. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.",
-      "first_seen": "2026-11-05T07:58:05+09:00",
-      "last_seen": "2026-11-09T07:48:44+09:00"
-    },
-    {
-      "provider": "PUBMED",
-      "uid": "43054020",
-      "drug": "SGLT2",
-      "kind": "논문 색인",
-      "event_date": "2026-11-04",
-      "status": "서지정보 등록 (연구결과 검증 전)",
-      "title": "Changes in CBC-derived inflammatory indices following dapagliflozin initiation in patients with type 2 diabetes mellitus.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43054020/",
-      "summary": "저널: Frontiers in endocrinology. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.",
-      "first_seen": "2026-12-01T19:57:18+09:00",
-      "last_seen": "2026-12-03T02:28:19+09:00"
-    },
-    {
-      "provider": "PUBMED",
-      "uid": "43054382",
-      "drug": "SGLT2",
-      "kind": "논문 색인",
-      "event_date": "2026-11-04",
-      "status": "서지정보 등록 (연구결과 검증 전)",
-      "title": "Metformin-based glucose-lowering regimens, circulating biomarkers, and exploratory muscle outcomes in type 2 diabetes: a cross-sectional study.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43054382/",
-      "summary": "저널: Frontiers in medicine. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.",
-      "first_seen": "2026-12-01T19:57:18+09:00",
-      "last_seen": "2026-12-03T02:28:19+09:00"
     }
   ],
   "changes": [
+    {
+      "detected_at": "2026-12-30T11:42:54+09:00",
+      "provider": "CTGOV",
+      "uid": "NCT04795531",
+      "title": "A Research Study to Compare Two Types of Insulin, a New Insulin, Insulin Icodec and an Available Insulin, Insulin Degludec, in People With Type 2 Diabetes Who Have Not Used Insulin Before (ONWARDS 3)",
+      "url": "https://clinicaltrials.gov/study/NCT04795531",
+      "drug": "insulin icodec"
+    },
     {
       "detected_at": "2026-12-29T13:14:00+09:00",
       "provider": "OPENFDA_LABEL",
@@ -4167,14 +4175,6 @@
       "title": "Phenotypic Diabetes Clusters and Durability of Glycemic Control With Glucose-Lowering Therapies in the GRADE Comparative Effectiveness Trial.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43159525/",
       "drug": "기저인슐린"
-    },
-    {
-      "detected_at": "2026-12-13T18:40:52+09:00",
-      "provider": "PUBMED",
-      "uid": "43165701",
-      "title": "Incretin-based therapies in COPD: metabolic comorbidity, emerging evidence, and research priorities.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43165701/",
-      "drug": "GLP-1·GIP"
     }
   ]
 }

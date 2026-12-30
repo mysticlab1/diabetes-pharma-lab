@@ -1,6 +1,6 @@
-# 당뇨병 치료제 정보 브리핑 — 2026-12-29 13:14 KST
+# 당뇨병 치료제 정보 브리핑 — 2026-12-30 11:42 KST
 
-최근 90일 이내 자료 300건 / 마지막 수집 2026-12-29T13:14:00+09:00
+최근 90일 이내 자료 300건 / 마지막 수집 2026-12-30T11:42:58+09:00
 
 **주의:** 국내 품목·성분 시범 API는 별도 키 필요. 허가사항·급여기준 변경을 완전히 감시하지 않으며 진료·처방 판단용이 아닙니다.
 
@@ -40,11 +40,29 @@
 자료원: PUBMED · 논문 색인
 저널: Endocrinology, diabetes & metabolism. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
+## 2027-01-01 · GLP-1·GIP / 경구 혈당강하제
+[Inverse Pharmacovigilance Signals of Psoriasis Associated With Incretin-related Drugs: A Disproportionality Analysis of the FDA Adverse Event Reporting System.](https://pubmed.ncbi.nlm.nih.gov/43251274/)
+
+자료원: PUBMED · 논문 색인
+저널: In vivo (Athens, Greece). 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
 ## 2026-12-31 · GLP-1·GIP
 [Pharmacy students' knowledge and attitudes regarding GLP-1 receptor agonist adverse effects in obesity management: a cross-sectional study.](https://pubmed.ncbi.nlm.nih.gov/42886550/)
 
 자료원: PUBMED · 논문 색인
 저널: The Libyan journal of medicine. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-29 · insulin icodec
+[A Research Study to Compare Two Types of Insulin, a New Insulin, Insulin Icodec and an Available Insulin, Insulin Degludec, in People With Type 2 Diabetes Who Have Not Used Insulin Before (ONWARDS 3)](https://clinicaltrials.gov/study/NCT04795531)
+
+자료원: CTGOV · 임상시험 등록정보
+연구 등록정보: 단계=['PHASE3'], 모집상태=COMPLETED, 등록인원=588, 개입=Insulin degludec, Insulin icodec, Placebo insulin degludec, Placebo insulin icodec. 임상 효과가 입증됐다는 의미는 아님.
+
+## 2026-12-29 · GLP-1·GIP
+[Oral semaglutide and cardiovascular protection: the weight of glycemic control.](https://pubmed.ncbi.nlm.nih.gov/43253093/)
+
+자료원: PUBMED · 논문 색인
+저널: The Journal of clinical endocrinology and metabolism. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
 ## 2026-12-28 · dapagliflozin
 [A Study to Evaluate the Efficacy and Safety of Dapagliflozin in Patient With Type 2 Diabetes Mellitus and Hypertension](https://clinicaltrials.gov/study/NCT05970237)
@@ -82,11 +100,29 @@
 자료원: PUBMED · 논문 색인
 저널: BJPsych open. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
+## 2026-12-28 · 경구 혈당강하제
+[Can Modulating AMPK and mTOR Signalling Pathways Improve T Cell Function in Metabolic Disease?](https://pubmed.ncbi.nlm.nih.gov/43251461/)
+
+자료원: PUBMED · 논문 색인
+저널: Diabetes, obesity & metabolism. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
 ## 2026-12-27 · SGLT2
 [Dapagliflozin to prevent cognitive decline after ischemic stroke in type 2 diabetes: a randomized, open-label clinical trial.](https://pubmed.ncbi.nlm.nih.gov/43244184/)
 
 자료원: PUBMED · 논문 색인
 저널: International journal of stroke : official journal of the International Stroke Society. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-24 · semaglutide
+[Ozempic](https://api.fda.gov/drug/label.json?search=set_id%3A%22adec4fd2-6858-4c99-91d4-531f5f2a2d79%22&limit=1)
+
+자료원: OPENFDA_LABEL · 미국 라벨 버전
+성분: SEMAGLUTIDE. 임상 관련 라벨 항목 식별값: 20845c74e9aa34. 동일 SET ID의 라벨 변경 감지용이며 국내 허가 여부/임상 조치 판단 근거가 아님.
+
+## 2026-12-24 · semaglutide
+[WEGOVY](https://api.fda.gov/drug/label.json?search=set_id%3A%22ee06186f-2aa3-4990-a760-757579d8f77b%22&limit=1)
+
+자료원: OPENFDA_LABEL · 미국 라벨 버전
+성분: SEMAGLUTIDE. 임상 관련 라벨 항목 식별값: 0c49186d4322de. 동일 SET ID의 라벨 변경 감지용이며 국내 허가 여부/임상 조치 판단 근거가 아님.
 
 ## 2026-12-24 · 경구 혈당강하제
 [Prescribing pattern and trajectories in type 2 diabetes in Jordan: a multi-center retrospective cohort study, 2015-2025.](https://pubmed.ncbi.nlm.nih.gov/43240643/)
@@ -327,39 +363,3 @@
 
 자료원: OPENFDA_LABEL · 미국 라벨 버전
 성분: SEMAGLUTIDE, CAGRILINTIDE. 임상 관련 라벨 항목 식별값: 0623f22f532a33. 동일 SET ID의 라벨 변경 감지용이며 국내 허가 여부/임상 조치 판단 근거가 아님.
-
-## 2026-12-17 · GLP-1·GIP
-[Starvation Ketoacidosis Caused by Off-Label Use of Tirzepatide in Non-Obese Patients Without Diabetes: Two Cases and a Literature Review.](https://pubmed.ncbi.nlm.nih.gov/43199139/)
-
-자료원: PUBMED · 논문 색인
-저널: Internal medicine (Tokyo, Japan). 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-12-17 · GLP-1·GIP
-[Dual GLP-1/GIP receptor agonist tirzepatide improves glycaemia and metabolic burden in a mouse model of double diabetes.](https://pubmed.ncbi.nlm.nih.gov/43203087/)
-
-자료원: PUBMED · 논문 색인
-저널: The Journal of endocrinology. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-12-17 · 경구 혈당강하제
-[Cardiovascular and Mortality Outcomes After Adding an SGLT2 Inhibitor Versus a GLP-1 Receptor Agonist in Metformin-Treated Type 2 Diabetes: A Target Trial Emulation in China.](https://pubmed.ncbi.nlm.nih.gov/43206297/)
-
-자료원: PUBMED · 논문 색인
-저널: Diabetes, obesity & metabolism. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-12-16 · GLP-1·GIP
-[GLP-1RA medications and alopecia: evaluating risk across populations with and without diabetes.](https://pubmed.ncbi.nlm.nih.gov/43196671/)
-
-자료원: PUBMED · 논문 색인
-저널: Proceedings (Baylor University. Medical Center). 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-12-16 · 경구 혈당강하제
-[Efficacy of crocin supplementation on atherogenic indices and endothelial function in people with type 2 diabetes under metformin treatment: a randomized double-blind controlled clinical trial.](https://pubmed.ncbi.nlm.nih.gov/43199700/)
-
-자료원: PUBMED · 논문 색인
-저널: Daru : journal of Faculty of Pharmacy, Tehran University of Medical Sciences. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
-
-## 2026-12-16 · 경구 혈당강하제
-[Association of Tirzepatide Use with Lower Risk of Primary Open-Angle Glaucoma in Type 2 Diabetes: A Propensity Score-Matched Real-World Cohort Study.](https://pubmed.ncbi.nlm.nih.gov/43219565/)
-
-자료원: PUBMED · 논문 색인
-저널: Clinical ophthalmology (Auckland, N.Z.). 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
