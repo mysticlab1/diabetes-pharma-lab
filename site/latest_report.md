@@ -1,6 +1,6 @@
-# 당뇨병 치료제 정보 브리핑 — 2026-12-30 11:42 KST
+# 당뇨병 치료제 정보 브리핑 — 2026-12-31 11:45 KST
 
-최근 90일 이내 자료 300건 / 마지막 수집 2026-12-30T11:42:58+09:00
+최근 90일 이내 자료 300건 / 마지막 수집 2026-12-31T11:45:14+09:00
 
 **주의:** 국내 품목·성분 시범 API는 별도 키 필요. 허가사항·급여기준 변경을 완전히 감시하지 않으며 진료·처방 판단용이 아닙니다.
 
@@ -46,11 +46,23 @@
 자료원: PUBMED · 논문 색인
 저널: In vivo (Athens, Greece). 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
+## 2027-01-01 · GLP-1·GIP
+[Cardio-Kidney-Metabolic Effects of Semaglutide: A Review of Weight-Dependent and Organ-Specific Actions.](https://pubmed.ncbi.nlm.nih.gov/43256868/)
+
+자료원: PUBMED · 논문 색인
+저널: European journal of clinical investigation. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
 ## 2026-12-31 · GLP-1·GIP
 [Pharmacy students' knowledge and attitudes regarding GLP-1 receptor agonist adverse effects in obesity management: a cross-sectional study.](https://pubmed.ncbi.nlm.nih.gov/42886550/)
 
 자료원: PUBMED · 논문 색인
 저널: The Libyan journal of medicine. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-30 · GLP-1·GIP
+[Glucagon-like peptide-1 receptor agonists and urological cancers: emerging evidence and unanswered questions.](https://pubmed.ncbi.nlm.nih.gov/43255011/)
+
+자료원: PUBMED · 논문 색인
+저널: Current opinion in urology. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
 ## 2026-12-29 · insulin icodec
 [A Research Study to Compare Two Types of Insulin, a New Insulin, Insulin Icodec and an Available Insulin, Insulin Degludec, in People With Type 2 Diabetes Who Have Not Used Insulin Before (ONWARDS 3)](https://clinicaltrials.gov/study/NCT04795531)
@@ -63,6 +75,18 @@
 
 자료원: PUBMED · 논문 색인
 저널: The Journal of clinical endocrinology and metabolism. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-29 · SGLT2 / 경구 혈당강하제
+[Platelet SGLT2 Inhibition Modulates Platelet-Neutrophil Crosstalk in T2DM.](https://pubmed.ncbi.nlm.nih.gov/43254047/)
+
+자료원: PUBMED · 논문 색인
+저널: Seminars in thrombosis and hemostasis. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-29 · GLP-1·GIP
+[Real-world semaglutide exposure pattern, metabolic response, and risk of vision-threatening diabetic retinopathy in type 2 diabetes with refractory hyperglycemia.](https://pubmed.ncbi.nlm.nih.gov/43255077/)
+
+자료원: PUBMED · 논문 색인
+저널: Journal of diabetes investigation. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
 ## 2026-12-28 · dapagliflozin
 [A Study to Evaluate the Efficacy and Safety of Dapagliflozin in Patient With Type 2 Diabetes Mellitus and Hypertension](https://clinicaltrials.gov/study/NCT05970237)
@@ -178,7 +202,7 @@
 자료원: PUBMED · 논문 색인
 저널: Endocrine practice : official journal of the American College of Endocrinology and the American Association of Clinical Endocrinologists. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
-## 2026-12-23 · SGLT2 / 경구 혈당강하제
+## 2026-12-23 · SGLT2
 [Empagliflozin-associated head tremor-a reversible and rechallenge-positive adverse reaction: case report.](https://pubmed.ncbi.nlm.nih.gov/43234384/)
 
 자료원: PUBMED · 논문 색인
@@ -339,27 +363,3 @@
 
 자료원: CTGOV · 임상시험 등록정보
 연구 등록정보: 단계=['PHASE3'], 모집상태=RECRUITING, 등록인원=210, 개입=CagriSema. 임상 효과가 입증됐다는 의미는 아님.
-
-## 2026-12-17 · tirzepatide
-[A Clinical Study to Evaluate the Effects of Enicepatide Versus Tirzepatide in Participants With Type 2 Diabetes and Inadequate Blood Sugar Control on Oral Glucose-Lowering Medications](https://clinicaltrials.gov/study/NCT07889648)
-
-자료원: CTGOV · 임상시험 등록정보
-연구 등록정보: 단계=['PHASE3'], 모집상태=RECRUITING, 등록인원=948, 개입=Enicepatide, Tirzepatide. 임상 효과가 입증됐다는 의미는 아님.
-
-## 2026-12-17 · dapagliflozin
-[Adding Acetazolamide on Top of SGLT2 Inhibition in Persons With Type 2 Diabetes](https://clinicaltrials.gov/study/NCT07902726)
-
-자료원: CTGOV · 임상시험 등록정보
-연구 등록정보: 단계=['PHASE2'], 모집상태=NOT_YET_RECRUITING, 등록인원=20, 개입=Acetazolamide 125 mg, Acetazolamide 250 mg, Acetazolamide 62.5 mg, Dapagliflozin 10mg. 임상 효과가 입증됐다는 의미는 아님.
-
-## 2026-12-17 · tirzepatide
-[Zepbound](https://api.fda.gov/drug/label.json?search=set_id%3A%22487cd7e7-434c-4925-99fa-aa80b1cc776b%22&limit=1)
-
-자료원: OPENFDA_LABEL · 미국 라벨 버전
-성분: TIRZEPATIDE. 임상 관련 라벨 항목 식별값: 63214bd3a2edd9. 동일 SET ID의 라벨 변경 감지용이며 국내 허가 여부/임상 조치 판단 근거가 아님.
-
-## 2026-12-17 · semaglutide
-[GLEMWAY](https://api.fda.gov/drug/label.json?search=set_id%3A%2274b84f50-f8c6-43f9-97a0-5e3f83b4990e%22&limit=1)
-
-자료원: OPENFDA_LABEL · 미국 라벨 버전
-성분: SEMAGLUTIDE, CAGRILINTIDE. 임상 관련 라벨 항목 식별값: 0623f22f532a33. 동일 SET ID의 라벨 변경 감지용이며 국내 허가 여부/임상 조치 판단 근거가 아님.
