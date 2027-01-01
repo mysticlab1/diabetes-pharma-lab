@@ -1,6 +1,6 @@
-# 당뇨병 치료제 정보 브리핑 — 2026-12-31 11:45 KST
+# 당뇨병 치료제 정보 브리핑 — 2027-01-01 11:45 KST
 
-최근 90일 이내 자료 300건 / 마지막 수집 2026-12-31T11:45:14+09:00
+최근 90일 이내 자료 300건 / 마지막 수집 2027-01-01T11:45:28+09:00
 
 **주의:** 국내 품목·성분 시범 API는 별도 키 필요. 허가사항·급여기준 변경을 완전히 감시하지 않으며 진료·처방 판단용이 아닙니다.
 
@@ -58,11 +58,23 @@
 자료원: PUBMED · 논문 색인
 저널: The Libyan journal of medicine. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
+## 2026-12-31 · SGLT2
+[Changes in Non-Invasive Liver Fibrosis Indices During Empagliflozin Treatment in Patients With Type 2 Diabetes.](https://pubmed.ncbi.nlm.nih.gov/43262240/)
+
+자료원: PUBMED · 논문 색인
+저널: Metabolic syndrome and related disorders. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
 ## 2026-12-30 · GLP-1·GIP
 [Glucagon-like peptide-1 receptor agonists and urological cancers: emerging evidence and unanswered questions.](https://pubmed.ncbi.nlm.nih.gov/43255011/)
 
 자료원: PUBMED · 논문 색인
 저널: Current opinion in urology. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-30 · SGLT2
+[Impact of Sodium-Glucose Cotransporter Inhibitors on Urolithiasis: A Network Meta-analysis of Randomized Clinical Trial Data.](https://pubmed.ncbi.nlm.nih.gov/43259027/)
+
+자료원: PUBMED · 논문 색인
+저널: Clinical therapeutics. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
 ## 2026-12-29 · insulin icodec
 [A Research Study to Compare Two Types of Insulin, a New Insulin, Insulin Icodec and an Available Insulin, Insulin Degludec, in People With Type 2 Diabetes Who Have Not Used Insulin Before (ONWARDS 3)](https://clinicaltrials.gov/study/NCT04795531)
@@ -129,6 +141,12 @@
 
 자료원: PUBMED · 논문 색인
 저널: Diabetes, obesity & metabolism. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-28 · 경구 혈당강하제
+[Impact of Pharmacogenomic Variability on Drug Response, Toxicity, and Health Outcomes in Non-Small Cell Lung Cancer and Type 2 Diabetes Mellitus: A Systematic Review.](https://pubmed.ncbi.nlm.nih.gov/43261619/)
+
+자료원: PUBMED · 논문 색인
+저널: Current drug metabolism. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
 ## 2026-12-27 · SGLT2
 [Dapagliflozin to prevent cognitive decline after ischemic stroke in type 2 diabetes: a randomized, open-label clinical trial.](https://pubmed.ncbi.nlm.nih.gov/43244184/)
@@ -345,21 +363,3 @@
 
 자료원: CTGOV · 임상시험 등록정보
 연구 등록정보: 단계=['PHASE3'], 모집상태=RECRUITING, 등록인원=80, 개입=CagriSema (Cagrilintide B and Semaglutide I), Placebo matched to CagriSema (Cagrilintide B and Semaglutide I). 임상 효과가 입증됐다는 의미는 아님.
-
-## 2026-12-17 · dapagliflozin
-[A Phase III Study to Investigate the Efficacy and Safety of the Combination of Elecoglipron and Dapagliflozin in Adults With Type 2 Diabetes Mellitus](https://clinicaltrials.gov/study/NCT07662109)
-
-자료원: CTGOV · 임상시험 등록정보
-연구 등록정보: 단계=['PHASE3'], 모집상태=RECRUITING, 등록인원=2000, 개입=Dapagliflozin, Dapagliflozin-matched placebo, Elecoglipron, Elecoglipron-matched placebo. 임상 효과가 입증됐다는 의미는 아님.
-
-## 2026-12-17 · dapagliflozin
-[A Phase III Study to Investigate the Efficacy and Safety of Elecoglipron Compared With Placebo in Adults With Type 2 Diabetes Mellitus and Impaired Renal Function on Background Dapagliflozin](https://clinicaltrials.gov/study/NCT07662135)
-
-자료원: CTGOV · 임상시험 등록정보
-연구 등록정보: 단계=['PHASE3'], 모집상태=RECRUITING, 등록인원=900, 개입=Elecoglipron, Placebo. 임상 효과가 입증됐다는 의미는 아님.
-
-## 2026-12-17 · semaglutide
-[Research Study on How People With Type 2 Diabetes Tolerate Switching From Semaglutide to Cagrisema](https://clinicaltrials.gov/study/NCT07817251)
-
-자료원: CTGOV · 임상시험 등록정보
-연구 등록정보: 단계=['PHASE3'], 모집상태=RECRUITING, 등록인원=210, 개입=CagriSema. 임상 효과가 입증됐다는 의미는 아님.
