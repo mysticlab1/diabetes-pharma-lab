@@ -1,6 +1,6 @@
-# 당뇨병 치료제 정보 브리핑 — 2027-01-01 11:45 KST
+# 당뇨병 치료제 정보 브리핑 — 2027-01-02 11:42 KST
 
-최근 90일 이내 자료 300건 / 마지막 수집 2027-01-01T11:45:28+09:00
+최근 90일 이내 자료 300건 / 마지막 수집 2027-01-02T11:42:45+09:00
 
 **주의:** 국내 품목·성분 시범 API는 별도 키 필요. 허가사항·급여기준 변경을 완전히 감시하지 않으며 진료·처방 판단용이 아닙니다.
 
@@ -63,6 +63,12 @@
 
 자료원: PUBMED · 논문 색인
 저널: Metabolic syndrome and related disorders. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
+
+## 2026-12-31 · 경구 혈당강하제
+[Sociodemographic Risk Factors and Pregnancy Outcomes in Women with Type 2 Diabetes.](https://pubmed.ncbi.nlm.nih.gov/43263413/)
+
+자료원: PUBMED · 논문 색인
+저널: Canadian journal of diabetes. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
 ## 2026-12-30 · GLP-1·GIP
 [Glucagon-like peptide-1 receptor agonists and urological cancers: emerging evidence and unanswered questions.](https://pubmed.ncbi.nlm.nih.gov/43255011/)
@@ -352,14 +358,8 @@
 자료원: PUBMED · 논문 색인
 저널: Hemodialysis international. International Symposium on Home Hemodialysis. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
 
-## 2026-12-17 · tirzepatide
-[A Research Study to See How Much CagriSema Lowers Blood Sugar and Body Weight Compared to Tirzepatide in People With Type 2 Diabetes Treated With Metformin, SGLT2 Inhibitor or Both](https://clinicaltrials.gov/study/NCT06534411)
+## 2026-12-18 · 경구 혈당강하제
+[Discovery of Benzimidazole-Based GPR40-Modulating Antidiabetic Agents that Enhance Insulin Secretion and GLUT4 Expression.](https://pubmed.ncbi.nlm.nih.gov/43265063/)
 
-자료원: CTGOV · 임상시험 등록정보
-연구 등록정보: 단계=['PHASE3'], 모집상태=COMPLETED, 등록인원=1023, 개입=Cagrilintide, Semaglutide, Tirzepatide. 임상 효과가 입증됐다는 의미는 아님.
-
-## 2026-12-17 · semaglutide
-[A Research Study to See How Much CagriSema Lowers Blood Sugar and Body Weight Compared to Placebo in Children and Adolescents With Type 2 Diabetes](https://clinicaltrials.gov/study/NCT07282613)
-
-자료원: CTGOV · 임상시험 등록정보
-연구 등록정보: 단계=['PHASE3'], 모집상태=RECRUITING, 등록인원=80, 개입=CagriSema (Cagrilintide B and Semaglutide I), Placebo matched to CagriSema (Cagrilintide B and Semaglutide I). 임상 효과가 입증됐다는 의미는 아님.
+자료원: PUBMED · 논문 색인
+저널: ACS omega. 자동 수집한 제목·서지정보만 저장. 연구의 유효성/안전성 결과를 제목으로부터 추론하지 않음.
